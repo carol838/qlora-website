@@ -1,6 +1,7 @@
 import { type FormEvent, useEffect, useState } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import WhatsAppIcon from '../components/WhatsAppIcon'
 import { contactEmail, contactFormAction, contactMailto, whatsappUrl } from '../lib/contact'
 import { absoluteUrl, applySEO, seoImages } from '../lib/seo'
@@ -228,9 +229,7 @@ export default function ContactPage() {
           <div className="mx-auto max-w-[1200px] overflow-hidden rounded-2xl bg-ink px-6 py-16 text-center text-white sm:px-10 md:py-24">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Final step</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss Your Project?</h2>
-            <div className="mt-10">
-              <a href="#inquiry-form" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Send Inquiry</a>
-            </div>
+            <ContactActions inquiryHref="#inquiry-form" />
           </div>
         </section>
       </main>

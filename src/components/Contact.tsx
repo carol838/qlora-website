@@ -1,3 +1,5 @@
+import ContactActions from './ContactActions'
+
 export default function Contact() {
   return (
     <section id="contact" className="scroll-mt-20 px-5 pb-16 pt-16 md:px-8 md:pb-24 md:pt-24">
@@ -23,11 +25,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-          <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Get in Touch</a>
-          <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Request a Quote</a>
-          <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Inquiry Form</a>
-        </div>
+        <ContactActions />
       </div>
     </section>
   )

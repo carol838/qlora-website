@@ -16,6 +16,7 @@ import ContactPage from './pages/ContactPage'
 import AboutPage from './pages/AboutPage'
 import ProductPage from './pages/ProductPage'
 import NotFoundPage from './pages/NotFoundPage'
+import FloatingWhatsApp from './components/FloatingWhatsApp'
 import { RoutePathContext } from './lib/RoutePathContext'
 
 type AppProps = {
@@ -46,6 +47,7 @@ export default function App({ initialPath }: AppProps) {
   return (
     <RoutePathContext.Provider value={path}>
       {page}
+      <FloatingWhatsApp />
     </RoutePathContext.Provider>
   )
 }
