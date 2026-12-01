@@ -1,7 +1,8 @@
 import { type FormEvent, useEffect, useState } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
-import { WhatsAppIcon, whatsappUrl } from '../components/FloatingWhatsApp'
+import WhatsAppIcon from '../components/WhatsAppIcon'
+import { contactEmail, contactFormAction, contactMailto, whatsappUrl } from '../lib/contact'
 import { absoluteUrl, applySEO, seoImages } from '../lib/seo'
 
 const reasons = [
@@ -121,12 +122,12 @@ export default function ContactPage() {
 
         <section className="pb-12 md:pb-16">
           <div className="shell grid gap-5 md:grid-cols-3">
-            <a href="mailto:sales@qloratech.com" className="rounded-2xl border border-line bg-white/60 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <a href={contactMailto} className="min-w-0 rounded-2xl border border-line bg-white/60 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-nordic">Email</p>
-              <p className="mt-4 text-lg font-medium text-ink">sales@qloratech.com</p>
+              <p className="mt-4 break-all text-lg font-medium text-ink">{contactEmail}</p>
             </a>
 
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="rounded-2xl border border-line bg-white/60 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-line bg-white/60 p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-soft">
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-nordic">WhatsApp</p>
               <div className="mt-4 flex items-center gap-3">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366] text-white">
@@ -151,7 +152,7 @@ export default function ContactPage() {
               <p className="body-copy mt-6">Share a water filtration inquiry and QLORA will help route your request.</p>
             </div>
 
-            <form action="https://formsubmit.co/ajax/sales@qloratech.com" method="POST" onSubmit={handleSubmit} className="grid gap-5 rounded-2xl bg-white/60 p-6 sm:p-8 lg:col-span-8">
+            <form action={contactFormAction} method="POST" onSubmit={handleSubmit} className="grid gap-5 rounded-2xl bg-white/60 p-6 sm:p-8 lg:col-span-8">
               <input type="hidden" name="_subject" value={inquirySubject} />
               <input type="hidden" name="_template" value="table" />
               <input type="hidden" name="_captcha" value="false" />
@@ -162,7 +163,7 @@ export default function ContactPage() {
               )}
               {submitError && (
                 <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-ink">
-                  Sorry, your message could not be sent. Please email sales@qloratech.com directly.
+                  Sorry, your message could not be sent. Please email <a href={contactMailto} className="break-all underline">{contactEmail}</a> directly.
                 </div>
               )}
               <div className="grid gap-5 sm:grid-cols-2">

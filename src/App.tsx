@@ -15,7 +15,6 @@ import quickConnectGuide from './data/quickConnectInlineFilterGuide.json'
 import ContactPage from './pages/ContactPage'
 import AboutPage from './pages/AboutPage'
 import ProductPage from './pages/ProductPage'
-import FloatingWhatsApp from './components/FloatingWhatsApp'
 import NotFoundPage from './pages/NotFoundPage'
 import { RoutePathContext } from './lib/RoutePathContext'
 
@@ -47,7 +46,6 @@ export default function App({ initialPath }: AppProps) {
   return (
     <RoutePathContext.Provider value={path}>
       {page}
-      <FloatingWhatsApp />
     </RoutePathContext.Provider>
   )
 }
