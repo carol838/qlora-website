@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import { getWaterDispenserById, getWaterDispenserHref, type WaterDispenserProduct } from '../data/waterDispenserProducts'
@@ -305,9 +306,7 @@ export default function WaterDispensersPage() {
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">
               Tell us your target application, required configuration and market needs. We can help evaluate suitable water dispenser solutions for your project.
             </p>
-            <div className="mt-10 flex justify-center">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Discuss Your Project</a>
-            </div>
+            <ContactActions className="mt-10" />
           </div>
         </section>
       </main>

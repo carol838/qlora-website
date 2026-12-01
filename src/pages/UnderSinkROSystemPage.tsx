@@ -1,5 +1,6 @@
 ﻿import { useEffect } from 'react'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import Header from '../components/Header'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -290,10 +291,9 @@ export default function UnderSinkROSystemPage() {
           <div className="shell">
             <div className="rounded-[2rem] bg-ink px-6 py-14 text-center text-white md:px-12 md:py-16">
               <h2 className="mx-auto max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Looking for a Reliable RO Manufacturing Partner?</h2>
-              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="/contact" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink transition hover:bg-white/90">Request Quote</a>
-                <a href="/contact" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Contact Us</a>
-              </div>
+              <ContactActions className="mt-8">
+                <a href="/contact" className="contact-action-primary">Request Quote</a>
+              </ContactActions>
             </div>
           </div>
         </section>

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import quickConnectGuide from '../data/quickConnectInlineFilterGuide.json'
 
@@ -174,9 +175,7 @@ export default function TechnicalKnowledge() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Technical support</p>
             <h2 className="headline mx-auto mt-5 max-w-4xl">Not Sure Which Filtration Solution Fits Your Application?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/60">Tell us about your water conditions, application and technical requirements. We can help you evaluate suitable filtration options.</p>
-            <div className="mt-9">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Discuss Your Project</a>
-            </div>
+            <ContactActions className="mt-9" />
           </div>
         </section>
       </main>

@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import Header from '../components/Header'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
@@ -288,9 +289,11 @@ export default function TanklessROSystemPage() {
             <div className="rounded-[2rem] bg-ink px-6 py-14 text-center text-white md:px-12 md:py-18">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Tankless RO projects</p>
               <h2 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Discuss Your Tankless RO OEM Project</h2>
-              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href={tanklessInquiryHref} className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink transition hover:bg-white/90">Request Tankless RO Quote</a>
-                <a href="/ro-systems" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Back to RO Systems</a>
+              <ContactActions className="mt-8">
+                <a href={tanklessInquiryHref} className="contact-action-primary">Request Tankless RO Quote</a>
+              </ContactActions>
+              <div className="mt-4 flex flex-wrap justify-center gap-3">
+                <a href="/ro-systems" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Back to RO Systems</a>
               </div>
             </div>
           </div>

@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 const articlePath = '/technical-knowledge/shower-filter-media-guide'
@@ -254,10 +255,9 @@ export default function ShowerFilterMediaGuideArticle() {
                 <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Shower filter configuration</p>
                 <h2 className="mt-5 max-w-2xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Build the Right Shower Filter for Your Market</h2>
                 <p className="mt-6 max-w-2xl text-base leading-7 text-white/60">Compare inline shower filter structures, media configurations and private-label requirements with the QLORA team.</p>
-                <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a href="/products/inline-shower-filter" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Explore Inline Shower Filter</a>
-                  <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:bg-white/10">Discuss Filter Configuration</a>
-                </div>
+                <ContactActions className="mt-10">
+                  <a href="/products/inline-shower-filter" className="contact-action-secondary">Explore Inline Shower Filter</a>
+                </ContactActions>
               </div>
               <div className="min-h-[300px] bg-white/5 p-4 lg:col-span-5 lg:p-6">
                 <img

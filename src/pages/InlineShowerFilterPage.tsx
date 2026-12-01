@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 const base = '/images/products/inline-shower-filter'
@@ -257,9 +258,11 @@ export default function InlineShowerFilterPage() {
           <div className="mx-auto max-w-[1200px] overflow-hidden rounded-[2rem] bg-ink px-6 py-14 text-center text-white sm:px-10 md:py-20">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss Inline Shower Filter?</h2>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Get Wholesale Quote</a>
-              <a href="/oem-private-label" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Discuss Your Project</a>
+            <ContactActions className="mt-10">
+              <a href="/contact" className="contact-action-primary">Get Wholesale Quote</a>
+            </ContactActions>
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              <a href="/oem-private-label" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Explore OEM Support</a>
             </div>
           </div>
         </section>

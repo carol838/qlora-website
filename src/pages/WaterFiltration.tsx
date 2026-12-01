@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -333,10 +334,9 @@ export default function WaterFiltration() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Find the Right Filter Solution</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/60">Tell us your application, product type or branding needs.</p>
-            <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request Quote</a>
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Contact Us</a>
-            </div>
+            <ContactActions className="mt-9">
+              <a href="/contact" className="contact-action-primary">Request Quote</a>
+            </ContactActions>
           </div>
         </section>
       </main>

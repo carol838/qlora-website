@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import { getWaterDispenserById, getWaterDispenserBySlug, getWaterDispenserHref, type WaterDispenserProduct } from '../data/waterDispenserProducts'
 import NotFoundPage from './NotFoundPage'
@@ -269,9 +270,11 @@ export default function WaterDispenserProductPage({ slug }: { slug: string }) {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Inquiry</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Discuss This Water Dispenser Project</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Tell us your target application, configuration needs and market requirements.</p>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Quote</a>
-              <a href="/water-dispensers" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/20 px-6 text-sm font-medium text-white transition hover:bg-white/10">Back to Water Dispensers</a>
+            <ContactActions className="mt-10">
+              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+            </ContactActions>
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              <a href="/water-dispensers" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Back to Water Dispensers</a>
             </div>
           </div>
         </section>

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 const pagePath = '/products/sparkling-water-dispenser'
@@ -251,7 +252,9 @@ export default function SparklingWaterDispenserPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Wholesale &amp; OEM inquiry</p>
             <h2 className="headline mx-auto mt-5 max-w-4xl">Looking for an OEM Sparkling Water Dispenser Supplier?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss QL-WD01 configurations, branding options, wholesale pricing and project requirements.</p>
-            <a href={wholesaleHref} className="mt-10 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Wholesale Quote</a>
+            <ContactActions className="mt-10">
+              <a href={wholesaleHref} className="contact-action-primary">Request a Wholesale Quote</a>
+            </ContactActions>
           </div>
         </section>
       </main>

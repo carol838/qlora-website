@@ -25,7 +25,9 @@ export default function Contact() {
           </div>
         </div>
 
-        <ContactActions />
+        <ContactActions>
+          <a href="/contact" className="contact-action-primary">Request a Quote</a>
+        </ContactActions>
       </div>
     </section>
   )

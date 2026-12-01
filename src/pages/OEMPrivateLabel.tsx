@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 const steps = [
@@ -156,10 +157,9 @@ export default function OEMPrivateLabel() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">OEM inquiry</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Let&apos;s Build Your Product Line</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/65">Tell us about your project and we&apos;ll help create the right filtration solution for your market.</p>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Start OEM Project</a>
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Contact Us</a>
-            </div>
+            <ContactActions className="mt-10">
+              <a href="/contact" className="contact-action-primary">Start OEM Project</a>
+            </ContactActions>
           </div>
         </section>
 

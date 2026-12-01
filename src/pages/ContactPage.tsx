@@ -229,7 +229,9 @@ export default function ContactPage() {
           <div className="mx-auto max-w-[1200px] overflow-hidden rounded-2xl bg-ink px-6 py-16 text-center text-white sm:px-10 md:py-24">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Final step</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss Your Project?</h2>
-            <ContactActions inquiryHref="#inquiry-form" />
+            <ContactActions>
+              <a href="#inquiry-form" className="contact-action-primary">Request a Quote</a>
+            </ContactActions>
           </div>
         </section>
       </main>

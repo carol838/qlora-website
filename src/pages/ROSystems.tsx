@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
 
@@ -202,9 +203,11 @@ export default function ROSystems() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Build Your RO Product Line?</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/70">Tell us your requirements and let QLORA support your business growth.</p>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Quote</a>
-              <a href="/oem-private-label" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Start OEM Project</a>
+            <ContactActions className="mt-10">
+              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+            </ContactActions>
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              <a href="/oem-private-label" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Start OEM Project</a>
             </div>
           </div>
         </section>

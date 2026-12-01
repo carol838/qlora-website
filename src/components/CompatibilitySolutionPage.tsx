@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from './Header'
 import Footer from './Footer'
+import ContactActions from './ContactActions'
 import CatalogDownloadLink from './CatalogDownloadLink'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -246,10 +247,9 @@ export default function CompatibilitySolutionPage({ data }: { data: Compatibilit
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Compatibility support</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Need Compatibility Verification?</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/70">Share your model reference, packaging needs and target market. QLORA will help confirm the right compatible filter solution.</p>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Quote</a>
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Contact Us</a>
-            </div>
+            <ContactActions className="mt-10">
+              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+            </ContactActions>
             <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-white/60">
               {data.relatedLinks.map(link => <a key={link.href} href={link.href} className="transition hover:text-white">{link.title}</a>)}
             </div>

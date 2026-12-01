@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { applySEO } from '../lib/seo'
 
 export default function TechnicalGuidePlaceholder() {
@@ -26,10 +27,9 @@ export default function TechnicalGuidePlaceholder() {
             <p className="eyebrow">Water Quality</p>
             <h1 className="mt-6 text-4xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">How to Choose the Right Water Filter for Different Water Problems</h1>
             <p className="body-copy mx-auto mt-7 max-w-2xl">This technical guide page is reserved for the upcoming full article. For product selection support, contact QLORA with your application and water condition requirements.</p>
-            <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+            <ContactActions className="mt-9">
               <a href="/technical-knowledge" className="button-secondary">Back to Technical Knowledge</a>
-              <a href="/contact" className="button-primary">Discuss Your Project</a>
-            </div>
+            </ContactActions>
           </div>
         </section>
       </main>

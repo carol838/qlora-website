@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import Header from '../components/Header'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -240,9 +241,11 @@ export default function InlineWaterFiltersPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Inline filter inquiry</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Source Inline Water Filters for Your Product Range</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Share your filter type, equipment, connection and target-market requirements for an OEM or wholesale discussion.</p>
-            <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href={inquiryHref} className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request Quote</a>
-              <a href="/water-filtration" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">View Water Filtration</a>
+            <ContactActions className="mt-9">
+              <a href={inquiryHref} className="contact-action-primary">Request Quote</a>
+            </ContactActions>
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              <a href="/water-filtration" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">View Water Filtration</a>
             </div>
           </div>
         </section>

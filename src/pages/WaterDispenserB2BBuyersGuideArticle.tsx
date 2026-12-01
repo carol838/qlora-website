@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -334,10 +335,11 @@ export default function WaterDispenserB2BBuyersGuideArticle() {
                 <h2 className="max-w-2xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Explore QLORA Water Dispenser Solutions</h2>
                 <p className="mt-6 max-w-2xl text-base leading-7 text-white/60"><a href="/water-dispensers" className="font-medium text-white underline decoration-white/30 underline-offset-4">QLORA offers water dispenser platforms</a> for residential, office and commercial applications, including floor-standing, countertop, bottom-loading and selected POU configurations.</p>
                 <p className="mt-5 max-w-2xl text-base leading-7 text-white/60">For B2B and <a href="/oem-private-label" className="font-medium text-white underline decoration-white/30 underline-offset-4">private-label projects</a>, product selection can be coordinated together with branding, packaging and configuration requirements.</p>
-                <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a href="/water-dispensers" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Explore Water Dispensers →</a>
-                  <CatalogDownloadLink label="Download Water Dispenser Catalog →" pageType="technical_knowledge" catalog="waterDispenserSolutions" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:bg-white/10" />
-                  <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:bg-white/10">Discuss Your Project →</a>
+                <ContactActions className="mt-10">
+                  <a href="/water-dispensers" className="contact-action-secondary">Explore Water Dispensers →</a>
+                </ContactActions>
+                <div className="mt-4 text-center">
+                  <CatalogDownloadLink label="Download Water Dispenser Catalog →" pageType="technical_knowledge" catalog="waterDispenserSolutions" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80" />
                 </div>
               </div>
               <div className="min-h-[300px] bg-white/5 p-4 lg:col-span-5 lg:p-6">

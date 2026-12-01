@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import CatalogDownloadLink from '../components/CatalogDownloadLink'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import heroImage from '../assets/home-ro-tank-tankless-banner.webp'
@@ -287,10 +288,12 @@ export default function TanklessROComparisonArticle() {
             <div className="mx-auto max-w-[1200px] overflow-hidden rounded-[2rem] bg-ink px-6 py-14 text-center text-white shadow-soft sm:px-10 md:py-18">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">RO system selection</p>
               <h2 className="mx-auto mt-5 max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Find the Right RO Platform for Your Market</h2>
-              <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="/products/tankless-ro-system" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Explore Tankless RO Systems</a>
-                <CatalogDownloadLink label="Download Tankless RO Systems Catalog" pageType="technical_knowledge" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:bg-white/10" />
-                <a href="/oem-private-label" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:bg-white/10">Discuss Your OEM Project</a>
+              <ContactActions className="mt-10">
+                <a href="/products/tankless-ro-system" className="contact-action-secondary">Explore Tankless RO Systems</a>
+              </ContactActions>
+              <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm font-medium text-white">
+                <CatalogDownloadLink label="Download Tankless RO Systems Catalog" pageType="technical_knowledge" className="underline underline-offset-4 hover:text-white/80" />
+                <a href="/oem-private-label" className="underline underline-offset-4 hover:text-white/80">Explore OEM Support</a>
               </div>
             </div>
           </section>

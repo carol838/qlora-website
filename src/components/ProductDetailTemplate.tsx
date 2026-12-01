@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from './Header'
 import Footer from './Footer'
+import ContactActions from './ContactActions'
 import CatalogDownloadLink from './CatalogDownloadLink'
 import { applySEO } from '../lib/seo'
 
@@ -310,10 +311,9 @@ export default function ProductDetailTemplate({ product }: { product: ProductDet
           <div className="mx-auto max-w-[1200px] overflow-hidden rounded-[2rem] bg-ink px-6 py-14 text-center text-white sm:px-10 md:py-20">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss {product.title}?</h2>
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Quote</a>
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-6 text-sm font-medium transition hover:bg-white/10">Contact Us</a>
-            </div>
+            <ContactActions>
+              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+            </ContactActions>
           </div>
         </section>
       </main>

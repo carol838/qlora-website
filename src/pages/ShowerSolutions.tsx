@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 const base = '/images/shower-solutions'
@@ -258,9 +259,7 @@ export default function ShowerSolutions() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Looking for Shower Products for Your Market?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/60">Tell us your target application, product requirements and market needs. We can help evaluate suitable shower solutions for your project.</p>
-            <div className="mt-9">
-              <a href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Contact QLORA</a>
-            </div>
+            <ContactActions className="mt-9" />
           </div>
         </section>
       </main>

@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import Header from '../components/Header'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -241,9 +242,9 @@ export default function KoreanStyleInlineFilterPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Wholesale &amp; OEM inquiry</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Looking for Korean Style Inline Filter Solutions?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss your water purifier requirements, filter media combinations and OEM customization options.</p>
-            <div className="mt-9">
-              <a href={inquiryHref} className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 text-sm font-medium text-ink transition hover:bg-mist">Request a Wholesale Quote</a>
-            </div>
+            <ContactActions className="mt-9">
+              <a href={inquiryHref} className="contact-action-primary">Request a Wholesale Quote</a>
+            </ContactActions>
           </div>
         </section>
       </main>

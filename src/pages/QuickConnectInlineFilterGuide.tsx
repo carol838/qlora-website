@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import guide from '../data/quickConnectInlineFilterGuide.json'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -123,7 +124,7 @@ export default function QuickConnectInlineFilterGuide() {
                     {id === 'sourcing' && (
                       <>
                         <p>Website: <a className={linkClass} href="/">https://www.qloratech.com</a></p>
-                        <a className="button-primary inline-flex" href="/contact">Contact QLORA</a>
+                        <ContactActions />
                       </>
                     )}
                   </div>

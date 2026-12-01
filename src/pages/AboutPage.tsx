@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
 export default function AboutPage() {
@@ -45,10 +46,9 @@ export default function AboutPage() {
               <p className="eyebrow">Global cooperation</p>
               <h2 className="headline mt-5">Built for Brands and Distributors</h2>
               <p className="body-copy mt-6">We support product selection, packaging direction and long-term cooperation for global water filtration markets.</p>
-              <div className="mt-9 flex flex-wrap gap-3">
-                <a href="/oem-private-label" className="button-primary">Explore OEM Support</a>
-                <a href="/contact" className="button-secondary">Contact Us</a>
-              </div>
+              <ContactActions className="mt-9">
+                <a href="/oem-private-label" className="button-secondary">Explore OEM Support</a>
+              </ContactActions>
             </div>
             <div className="overflow-hidden rounded-2xl bg-white lg:col-span-7">
               <img src="/images/about-global-shipping.webp" alt="Water filtration products prepared for container shipping and global distribution" className="aspect-[4/3] w-full object-cover" loading="lazy" decoding="async" width="1400" height="933" />
