@@ -196,7 +196,7 @@ export const indexableRoutes = [
       },
     }],
   }),
-  route('/products/korean-style-inline-filter', 'Korean Style Inline Water Filters | U-Shape OEM Supplier | QLORA', 'QLORA supplies Korean-style U-shape inline water filter cartridges for residential water purifiers. 296 mm design, 1/4" and 3/8" connections, flexible filter media and OEM private label support.', {
+  route('/products/korean-style-inline-filter', 'Korean-Style Inline Water Filter | QLORA', 'Source 296 mm Korean-style U-shape inline cartridges with 1/4" or 3/8" connections for compatible water purifiers. Wholesale and OEM options from QLORA.', {
     image: '/images/products/korean-style-inline-filter/u-shape-inline-filter-set.png',
     breadcrumbs: [['Water Filtration', '/water-filtration'], ['Inline Water Filters', '/products/inline-water-filters'], ['Korean Style Inline Filter', '/products/korean-style-inline-filter']],
     schemas: [{
@@ -204,7 +204,7 @@ export const indexableRoutes = [
       '@type': 'WebPage',
       name: 'Korean Style Inline Water Filter Cartridges',
       url: `${siteUrl}/products/korean-style-inline-filter`,
-      description: 'QLORA supplies Korean-style U-shape inline water filter cartridges for residential water purifiers. 296 mm design, 1/4" and 3/8" connections, flexible filter media and OEM private label support.',
+      description: 'Source 296 mm Korean-style U-shape inline cartridges with 1/4" or 3/8" connections for compatible water purifiers. Wholesale and OEM options from QLORA.',
       primaryImageOfPage: {
         '@type': 'ImageObject',
         url: `${siteUrl}/images/products/korean-style-inline-filter/u-shape-inline-filter-set.png`,

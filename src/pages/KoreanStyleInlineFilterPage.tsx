@@ -6,8 +6,8 @@ import { absoluteUrl, applySEO } from '../lib/seo'
 
 const pagePath = '/products/korean-style-inline-filter'
 const imageBase = '/images/products/korean-style-inline-filter'
-const pageTitle = 'Korean Style Inline Water Filters | U-Shape OEM Supplier | QLORA'
-const pageDescription = 'QLORA supplies Korean-style U-shape inline water filter cartridges for residential water purifiers. 296 mm design, 1/4" and 3/8" connections, flexible filter media and OEM private label support.'
+const pageTitle = 'Korean-Style Inline Water Filter | QLORA'
+const pageDescription = 'Source 296 mm Korean-style U-shape inline cartridges with 1/4" or 3/8" connections for compatible water purifiers. Wholesale and OEM options from QLORA.'
 const inquirySubject = 'Korean Style U-Shape Inline Filter Inquiry'
 const inquiryMessage = 'I would like to discuss your Korean Style U-Shape Inline Filter products, including connection options, filter media configurations and OEM/private label requirements.'
 const inquiryHref = `/contact?subject=${encodeURIComponent(inquirySubject)}&message=${encodeURIComponent(inquiryMessage)}`
@@ -96,15 +96,14 @@ export default function KoreanStyleInlineFilterPage() {
             <div className="grid items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
               <div>
                 <p className="eyebrow">Residential inline filtration</p>
-                <h1 className="mt-5 max-w-3xl text-5xl font-semibold tracking-[-0.05em] sm:text-6xl lg:text-7xl">Korean Style Inline Water Filter Cartridges</h1>
-                <p className="mt-6 max-w-xl text-2xl font-medium leading-9 tracking-[-0.02em] text-ink/78">Compact U-Shape Filter Design for Residential Water Purification Systems.</p>
-                <p className="mt-6 max-w-xl text-base leading-7 text-ink/62">QLORA supplies Korean-style inline filter cartridges for household water purification applications, with multiple filter media configurations and connection options to support different system requirements.</p>
+                <h1 className="mt-5 max-w-3xl text-4xl font-semibold tracking-[-0.05em] sm:text-6xl lg:text-7xl">Korean-Style Inline Water Filter Cartridges</h1>
+                <p className="mt-6 max-w-xl text-base leading-7 text-ink/62">Source 296 mm U-shape replacement cartridges for compatible residential water purifiers. Choose a 1/4&quot; or 3/8&quot; connection and tell us which filter media you need. QLORA supplies distributors and OEM buyers, with private labeling available for suitable projects.</p>
                 <div className="mt-8 flex flex-wrap gap-2">
                   {highlights.map((item) => <span key={item} className="rounded-full border border-line bg-white/60 px-4 py-2 text-sm font-medium text-ink/65">{item}</span>)}
                 </div>
-                <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+                <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                   <a href={inquiryHref} className="button-primary">Request a Wholesale Quote</a>
-                  <a href={inquiryHref} className="button-secondary">Discuss Your OEM Project</a>
+                  <a href="#dimensions-connections" className="button-secondary">View Dimensions &amp; Connections</a>
                 </div>
               </div>
               <div className="overflow-hidden rounded-[2rem] border border-line bg-white p-5 shadow-soft sm:p-8">
@@ -134,12 +133,13 @@ export default function KoreanStyleInlineFilterPage() {
           </div>
         </section>
 
-        <section className="py-14 md:py-20">
+        <section id="dimensions-connections" className="scroll-mt-6 py-14 md:py-20">
           <div className="shell">
             <div className="mx-auto max-w-3xl text-center">
               <p className="eyebrow">Technical reference</p>
               <h2 className="headline mt-5">Dimensions &amp; Connection Options</h2>
               <p className="body-copy mx-auto mt-6 max-w-2xl">The connection option can be selected according to the customer’s residential water purifier design. No additional dimensional specifications are implied.</p>
+              <p className="body-copy mx-auto mt-4 max-w-2xl">For replacement orders, send us your current cartridge model or a photo of the label and fittings so we can check compatibility.</p>
             </div>
             <div className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-[2rem] border border-line bg-white p-3 shadow-soft sm:p-5">
               <img src={`${imageBase}/u-shape-specifications.png`} alt="U-shape inline filter dimensions showing 296 millimeter length and 1/4-inch and 3/8-inch connection options" className="h-auto w-full rounded-[1.5rem] object-contain" loading="lazy" decoding="async" width="1600" height="1200" />
