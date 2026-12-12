@@ -169,7 +169,7 @@ export default function WaterDispensersPage() {
               </p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
                 <a href="#explore-water-dispensers" className="button-primary">Explore Water Dispensers</a>
-                <a href="/contact" className="button-secondary">Discuss Your Project</a>
+                <a href="/contact" data-quote-request className="button-secondary">Discuss Your Project</a>
                 <CatalogDownloadLink label="Download Catalog" pageType="water_dispensers" catalog="waterDispenserSolutions" />
               </div>
             </div>
@@ -272,7 +272,7 @@ export default function WaterDispensersPage() {
             </div>
             <div className="flex flex-col gap-3 lg:col-span-5 lg:items-stretch">
               <a href="/water-filtration" className="button-primary justify-center">Explore Water Filtration</a>
-              <a href="/contact" className="button-secondary justify-center">Discuss a POU Project</a>
+              <a href="/contact" data-quote-request className="button-secondary justify-center">Discuss a POU Project</a>
             </div>
           </div>
         </section>

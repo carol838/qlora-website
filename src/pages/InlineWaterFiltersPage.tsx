@@ -117,7 +117,7 @@ export default function InlineWaterFiltersPage() {
                 <p className="mt-7 max-w-xl text-lg leading-8 text-ink/68">QLORA supplies inline water filtration solutions for residential water purifiers, under-sink filtration systems and compatible multi-stage water treatment configurations.</p>
                 <p className="mt-4 max-w-xl text-base leading-7 text-ink/58">Explore different filtration media and cartridge options for OEM, private-label and wholesale supply projects.</p>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                  <a href={inquiryHref} className="button-primary">Request a Quote</a>
+                  <a href={inquiryHref} data-quote-request className="button-primary">Request a Quote</a>
                   <a href="#inline-filter-range" className="button-secondary">Explore Filter Types</a>
                 </div>
               </div>
@@ -242,7 +242,7 @@ export default function InlineWaterFiltersPage() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Source Inline Water Filters for Your Product Range</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Share your filter type, equipment, connection and target-market requirements for an OEM or wholesale discussion.</p>
             <ContactActions className="mt-9">
-              <a href={inquiryHref} className="contact-action-primary">Request Quote</a>
+              <a href={inquiryHref} data-quote-request className="contact-action-primary">Request Quote</a>
             </ContactActions>
             <div className="mt-4 flex flex-wrap justify-center gap-3">
               <a href="/water-filtration" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">View Water Filtration</a>

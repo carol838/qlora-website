@@ -32,11 +32,12 @@ const oemOptions = [
   ['B2B supply support', 'Product discussions are structured for water purifier brands, manufacturers, distributors and replacement filter suppliers.'],
 ]
 
-const applications = [
-  'Household water purifiers',
-  'Under-sink drinking water filtration systems',
-  'Residential water purification equipment',
-  'Replacement filter programs for water purifier brands',
+const systemFeatures = [
+  '4-stage and 5-stage filtration configurations',
+  'Flexible filtration media combinations',
+  'Compact U-type connection design',
+  'Replacement cartridge supply',
+  'OEM and private-label options',
 ]
 
 const faqs = [
@@ -103,7 +104,7 @@ export default function KoreanStyleInlineFilterPage() {
                   {highlights.map((item) => <span key={item} className="rounded-full border border-line bg-white/60 px-4 py-2 text-sm font-medium text-ink/65">{item}</span>)}
                 </div>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a href={inquiryHref} className="button-primary">Request a Wholesale Quote</a>
+                  <a href={inquiryHref} data-quote-request className="button-primary">Request a Wholesale Quote</a>
                   <a href="#dimensions-connections" className="button-secondary">View Dimensions &amp; Connections</a>
                 </div>
               </div>
@@ -178,7 +179,7 @@ export default function KoreanStyleInlineFilterPage() {
               <img src={`${imageBase}/inline-filter-media-specifications.png`} alt="QLORA inline filter media and performance specifications reference" className="h-auto w-full rounded-[1.5rem] object-contain" loading="lazy" decoding="async" width="1674" height="935" />
             </div>
             <div className="mt-9 text-center">
-              <a href={inquiryHref} className="button-primary">Discuss Your Filter Configuration</a>
+              <a href={inquiryHref} data-quote-request className="button-primary">Discuss Your Filter Configuration</a>
             </div>
           </div>
         </section>
@@ -205,18 +206,27 @@ export default function KoreanStyleInlineFilterPage() {
         </section>
 
         <section className="bg-mist py-14 md:py-20">
-          <div className="shell grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
-            <div className="lg:col-span-5">
-              <p className="eyebrow">Residential use</p>
-              <h2 className="headline mt-5">Applications</h2>
-              <p className="body-copy mt-6">Application discussions focus on compatible residential water purification equipment and replacement filter programs.</p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
-              {applications.map((application) => (
-                <article key={application} className="rounded-[1.5rem] border border-line bg-white/70 p-6 shadow-sm">
-                  <h3 className="text-lg font-semibold leading-7">{application}</h3>
-                </article>
-              ))}
+          <div className="shell grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+            <figure className="min-w-0 rounded-[2rem] border border-line bg-white p-3 shadow-soft sm:p-5">
+              <img
+                src={koreanStyleGuide.images.hero.src}
+                alt="Illustrative multi-stage water purification system with Korean style U-type inline cartridges"
+                width={koreanStyleGuide.images.hero.width}
+                height={koreanStyleGuide.images.hero.height}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-[1.25rem] object-contain"
+              />
+              <figcaption className="mt-3 text-center text-sm leading-6 text-ink/60">Illustrative system layout. Confirm fittings and cartridge configuration for your purifier model.</figcaption>
+            </figure>
+            <div>
+              <p className="eyebrow">System applications</p>
+              <h2 className="headline mt-5">Multi-Stage Water Filtration Systems</h2>
+              <p className="body-copy mt-6">Korean style U-type inline filter cartridges can be integrated into compact multi-stage water purification systems. Flexible filtration media configurations allow water purifier brands and OEM partners to develop solutions based on different water treatment requirements.</p>
+              <ul className="mt-6 list-disc space-y-2 pl-5 text-sm leading-6 text-ink/70">
+                {systemFeatures.map((feature) => <li key={feature}>{feature}</li>)}
+              </ul>
+              <a href={inquiryHref + '#inquiry-form'} data-quote-request className="button-primary mt-8">Discuss Your Filter Configuration</a>
             </div>
           </div>
         </section>
@@ -245,7 +255,7 @@ export default function KoreanStyleInlineFilterPage() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Looking for Korean Style Inline Filter Solutions?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss your water purifier requirements, filter media combinations and OEM customization options.</p>
             <ContactActions className="mt-9">
-              <a href={inquiryHref} className="contact-action-primary">Request a Wholesale Quote</a>
+              <a href={inquiryHref} data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
             </ContactActions>
           </div>
         </section>

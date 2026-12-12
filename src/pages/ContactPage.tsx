@@ -1,10 +1,11 @@
-import { type FormEvent, useEffect, useState } from 'react'
+import { type FormEvent, useEffect, useRef, useState } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import ContactActions from '../components/ContactActions'
 import WhatsAppIcon from '../components/WhatsAppIcon'
 import { contactEmail, contactFormAction, contactMailto, whatsappUrl } from '../lib/contact'
 import { absoluteUrl, applySEO, seoImages } from '../lib/seo'
+import { trackEvent } from '../lib/analytics'
 
 const reasons = [
   ['Product Expertise', 'Guidance across RO systems, replacement filters and application needs.'],
@@ -12,30 +13,13 @@ const reasons = [
   ['Global Supply', 'Export-ready cooperation for distributors and water brands.'],
 ]
 
-const leadTrackingKey = 'qlora_contact_generate_lead_tracked'
 const defaultInquirySubject = 'New QLORA Website Inquiry'
-
-function trackContactLead() {
-  const analyticsWindow = window as typeof window & {
-    gtag?: (command: 'event', eventName: string, parameters: Record<string, string>) => void
-  }
-
-  analyticsWindow.gtag?.('event', 'generate_lead', {
-    form_name: 'contact_inquiry',
-    source: 'website_contact',
-  })
-}
-
-function trackContactLeadOnce() {
-  if (sessionStorage.getItem(leadTrackingKey) === 'true') return
-  trackContactLead()
-  sessionStorage.setItem(leadTrackingKey, 'true')
-}
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false)
   const [submitError, setSubmitError] = useState(false)
   const [submitting, setSubmitting] = useState(false)
+  const inFlight = useRef(false)
   const [inquirySubject, setInquirySubject] = useState(defaultInquirySubject)
   const [inquiryMessage, setInquiryMessage] = useState('')
 
@@ -56,33 +40,26 @@ export default function ContactPage() {
     })
 
     const searchParams = new URLSearchParams(window.location.search)
-    const confirmedSubmission = searchParams.get('sent') === 'true'
     const requestedSubject = searchParams.get('subject')?.trim()
     const requestedMessage = searchParams.get('message')?.trim()
 
     if (requestedSubject) setInquirySubject(requestedSubject.slice(0, 160))
     if (requestedMessage) setInquiryMessage(requestedMessage.slice(0, 2000))
 
-    if (!confirmedSubmission) return
-
-    setSubmitted(true)
-
-    trackContactLeadOnce()
-
-    window.history.replaceState({}, '', window.location.pathname)
   }, [])
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
+    if (inFlight.current) return
     const form = event.currentTarget
     if (!form.checkValidity()) {
       form.reportValidity()
       return
     }
+    inFlight.current = true
     setSubmitting(true)
     setSubmitError(false)
     setSubmitted(false)
-    sessionStorage.removeItem(leadTrackingKey)
 
     try {
       const response = await fetch(form.action, {
@@ -95,7 +72,12 @@ export default function ContactPage() {
       const formSubmitConfirmed = result.success === true || result.success === 'true'
 
       if (!response.ok || !formSubmitConfirmed) throw new Error('Form submission failed')
-      trackContactLeadOnce()
+      trackEvent('generate_lead', {
+        form_name: 'contact_inquiry',
+        source: 'website_contact',
+        contact_method: 'inquiry_form',
+        cta_location: 'inquiry_form',
+      })
       setSubmitted(true)
       form.reset()
       setInquirySubject(defaultInquirySubject)
@@ -103,6 +85,7 @@ export default function ContactPage() {
     } catch {
       setSubmitError(true)
     } finally {
+      inFlight.current = false
       setSubmitting(false)
     }
   }
@@ -230,7 +213,7 @@ export default function ContactPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Final step</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss Your Project?</h2>
             <ContactActions>
-              <a href="#inquiry-form" className="contact-action-primary">Request a Quote</a>
+              <a href="#inquiry-form" data-quote-request className="contact-action-primary">Request a Quote</a>
             </ContactActions>
           </div>
         </section>

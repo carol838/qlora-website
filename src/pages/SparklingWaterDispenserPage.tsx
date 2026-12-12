@@ -136,7 +136,7 @@ export default function SparklingWaterDispenserPage() {
               <p className="mt-6 text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-tight tracking-tight text-ink/75">Hot, Cold &amp; Ambient Water with Optional Sparkling Water</p>
               <p className="body-copy mt-6 max-w-3xl leading-8">Discover QL-WD01, a floor-standing water dispenser combining integrated filtration, heating and cooling, with an optional sparkling water configuration for OEM and wholesale buyers.</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <a href={wholesaleHref} className="button-primary">Request Wholesale Quote</a>
+                <a href={wholesaleHref} data-quote-request className="button-primary">Request Wholesale Quote</a>
                 <a href="#technical-specifications" className="button-secondary">View Specifications</a>
               </div>
               <p className="mt-5 text-sm font-medium text-ink/55">Sparkling water is available as an optional configuration for QL-WD01.</p>
@@ -218,7 +218,7 @@ export default function SparklingWaterDispenserPage() {
               <h2 className="headline mt-5">OEM &amp; Private Label Water Dispenser Solutions</h2>
               <p className="body-copy mt-6 leading-8">Configure QL-WD01 for distribution, wholesale and private-label projects with options reviewed against your market requirements.</p>
               <div className="mt-8"><CheckList items={['Custom branding and logo', 'Product color options', 'Plug configurations', 'Filtration configuration', 'Packaging customization subject to confirmation']} /></div>
-              <a href={oemHref} className="button-primary mt-9">Discuss Your OEM Project</a>
+              <a href={oemHref} data-quote-request className="button-primary mt-9">Discuss Your OEM Project</a>
             </div>
             <div className="lg:col-span-6">
               <div className="overflow-hidden rounded-[2rem] bg-white p-4 shadow-soft">
@@ -253,7 +253,7 @@ export default function SparklingWaterDispenserPage() {
             <h2 className="headline mx-auto mt-5 max-w-4xl">Looking for an OEM Sparkling Water Dispenser Supplier?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss QL-WD01 configurations, branding options, wholesale pricing and project requirements.</p>
             <ContactActions className="mt-10">
-              <a href={wholesaleHref} className="contact-action-primary">Request a Wholesale Quote</a>
+              <a href={wholesaleHref} data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
             </ContactActions>
           </div>
         </section>

@@ -101,8 +101,8 @@ export default function IShapeInlineFilterPage() {
                   {highlights.map((item) => <span key={item} className="rounded-full border border-line bg-white/60 px-4 py-2 text-sm font-medium text-ink/65">{item}</span>)}
                 </div>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                  <a href={inquiryHref} className="button-primary">Request a Wholesale Quote</a>
-                  <a href={inquiryHref} className="button-secondary">Discuss Your OEM Project</a>
+                  <a href={inquiryHref} data-quote-request className="button-primary">Request a Wholesale Quote</a>
+                  <a href={inquiryHref} data-quote-request className="button-secondary">Discuss Your OEM Project</a>
                 </div>
               </div>
               <div className="overflow-hidden rounded-[2rem] border border-line bg-white p-5 shadow-soft sm:p-8">
@@ -174,7 +174,7 @@ export default function IShapeInlineFilterPage() {
             <div className="mt-10 overflow-hidden rounded-[2rem] border border-line bg-white p-3 shadow-soft sm:p-5">
               <img src={`${imageBase}/inline-filter-media-specifications.png`} alt="QLORA inline filter media and performance specifications reference" className="h-auto w-full rounded-[1.5rem] object-contain" loading="lazy" decoding="async" width="1672" height="941" />
             </div>
-            <div className="mt-9 text-center"><a href={inquiryHref} className="button-primary">Discuss Your Filter Configuration</a></div>
+            <div className="mt-9 text-center"><a href={inquiryHref} data-quote-request className="button-primary">Discuss Your Filter Configuration</a></div>
           </div>
         </section>
 
@@ -231,7 +231,7 @@ export default function IShapeInlineFilterPage() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Looking for I-Shape Inline Filter Solutions?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss your residential water filtration requirements, filter media combinations and OEM customization options.</p>
             <ContactActions className="mt-9">
-              <a href={inquiryHref} className="contact-action-primary">Request a Wholesale Quote</a>
+              <a href={inquiryHref} data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
             </ContactActions>
           </div>
         </section>

@@ -176,7 +176,7 @@ export default function ProductDetailTemplate({ product }: { product: ProductDet
               <h1 className="display mt-6 max-w-2xl">{product.title}</h1>
               <p className="body-copy mt-7 max-w-xl">{product.intro}</p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                <a href="/contact" className="button-primary">Request Quote</a>
+                <a href="/contact" data-quote-request className="button-primary">Request Quote</a>
                 <a href="/oem-private-label" className="button-secondary">OEM Service</a>
                 {product.catalogDownload && (
                   <CatalogDownloadLink
@@ -263,7 +263,7 @@ export default function ProductDetailTemplate({ product }: { product: ProductDet
               <p className="body-copy mt-6">QLORA supports private label branding, packaging direction and product configuration for international water filtration partners.</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="/oem-private-label" className="button-primary">OEM Service</a>
-                <a href="/contact" className="button-secondary">Request Quote</a>
+                <a href="/contact" data-quote-request className="button-secondary">Request Quote</a>
               </div>
             </div>
             <div className="lg:col-span-7">
@@ -312,7 +312,7 @@ export default function ProductDetailTemplate({ product }: { product: ProductDet
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss {product.title}?</h2>
             <ContactActions>
-              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+              <a href="/contact" data-quote-request className="contact-action-primary">Request a Quote</a>
             </ContactActions>
           </div>
         </section>

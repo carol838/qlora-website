@@ -25,7 +25,10 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-E0Z6RK4BTJ');
+      gtag('config', 'G-E0Z6RK4BTJ', {
+        page_location: window.location.origin + window.location.pathname,
+        page_referrer: document.referrer ? new URL(document.referrer).origin : ''
+      });
     </script>
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){

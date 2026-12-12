@@ -85,7 +85,7 @@ function ProductCard({ product }: { product: ShowerProduct }) {
           {product.finish && <p>Finish: {product.finish}</p>}
           {product.size && <p>Size: {product.size}</p>}
         </div>
-        <a href="/contact" className="mt-auto pt-6 text-sm font-medium text-nordic">Request Details &rarr;</a>
+        <a href="/contact" data-quote-request className="mt-auto pt-6 text-sm font-medium text-nordic">Request Details &rarr;</a>
       </div>
     </article>
   )
@@ -133,7 +133,7 @@ export default function ShowerSolutions() {
               <p className="mt-4 max-w-xl text-base leading-7 text-ink/55">Prioritize inline shower filters with configurable 15-stage, 20-stage and 25-stage media options, alongside filtered hand showers and supporting accessories.</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="#explore-shower-solutions" className="button-primary">Explore Products</a>
-                <a href="/contact" className="button-secondary">Discuss Your Project</a>
+                <a href="/contact" data-quote-request className="button-secondary">Discuss Your Project</a>
               </div>
             </div>
             <div className="lg:col-span-6">
@@ -179,7 +179,7 @@ export default function ShowerSolutions() {
               </div>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="/products/inline-shower-filter" className="button-primary">View Inline Shower Filter</a>
-                <a href="/contact" className="button-secondary">Discuss OEM Supply</a>
+                <a href="/contact" data-quote-request className="button-secondary">Discuss OEM Supply</a>
               </div>
             </div>
             <div className="lg:col-span-5">

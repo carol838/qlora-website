@@ -13,7 +13,7 @@ export default function Hero() {
               <a href="/products/tankless-ro-system" className="button-primary">Tankless RO Systems</a>
               <a href="/products/inline-water-filters" className="button-secondary">Inline Water Filters</a>
             </div>
-            <a href="/contact" className="mt-5 inline-block text-sm font-semibold text-nordic underline decoration-nordic/30 underline-offset-4">Discuss an OEM project →</a>
+            <a href="/contact" data-quote-request className="mt-5 inline-block text-sm font-semibold text-nordic underline decoration-nordic/30 underline-offset-4">Discuss an OEM project →</a>
           </div>
         </div>
         <div className="min-h-[420px] overflow-hidden bg-[#e9e6df]">

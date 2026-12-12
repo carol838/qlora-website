@@ -152,7 +152,7 @@ export default function KoreanStyleWaterFilterGuide() {
               <p className="mx-auto mt-6 max-w-2xl leading-7 text-white/70">QLORA provides inline water filtration solutions for water purifier brands, importers, distributors and wholesale buyers. Contact us to discuss your required cartridge dimensions, connection design and filtration configuration.</p>
               <ContactActions>
                 <a href={inlineFilters} className="contact-action-secondary">Explore Inline Water Filters</a>
-                <a href="/contact#inquiry-form" className="contact-action-primary">Request a Wholesale Quote</a>
+                <a href="/contact#inquiry-form" data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
               </ContactActions>
             </div>
           </section>

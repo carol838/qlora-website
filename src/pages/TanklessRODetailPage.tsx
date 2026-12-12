@@ -133,7 +133,7 @@ export default function TanklessRODetailPage({ slug }: { slug: string }) {
                   ))}
                 </div>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                  <a href="/contact" className="button-primary">Request Details</a>
+                  <a href="/contact" data-quote-request className="button-primary">Request Details</a>
                   <a href="/oem-private-label" className="button-secondary">Discuss OEM Options</a>
                   <CatalogDownloadLink label="Download Catalog" pageType="product_detail" />
                 </div>
@@ -285,7 +285,7 @@ export default function TanklessRODetailPage({ slug }: { slug: string }) {
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Inquiry</p>
               <h2 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Discuss This Tankless RO Project</h2>
               <ContactActions className="mt-8">
-                <a href="/contact" className="contact-action-primary">Request Details</a>
+                <a href="/contact" data-quote-request className="contact-action-primary">Request Details</a>
               </ContactActions>
               <div className="mt-4 flex flex-wrap justify-center gap-3">
                 <a href="/products/tankless-ro-system" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Back to Tankless RO Systems</a>

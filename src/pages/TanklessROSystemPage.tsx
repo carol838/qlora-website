@@ -112,7 +112,7 @@ export default function TanklessROSystemPage() {
                 </p>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
                   <a href="#tankless-models" className="button-primary">Explore Models</a>
-                  <a href={tanklessInquiryHref} className="button-secondary">Get Wholesale Quote</a>
+                  <a href={tanklessInquiryHref} data-quote-request className="button-secondary">Get Wholesale Quote</a>
                   <CatalogDownloadLink label="Download Catalog" pageType="tankless_ro" />
                 </div>
                 <p className="mt-4 text-sm leading-6 text-ink/50">For distributors, importers and private-label projects.</p>
@@ -266,7 +266,7 @@ export default function TanklessROSystemPage() {
                 <p className="mt-5 text-sm leading-6 text-ink/52">Available options and evaluation steps depend on the selected platform and project requirements.</p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <a href="/oem-private-label" className="button-primary">OEM Service</a>
-                  <a href={tanklessInquiryHref} className="button-secondary">Request Tankless RO Quote</a>
+                  <a href={tanklessInquiryHref} data-quote-request className="button-secondary">Request Tankless RO Quote</a>
                 </div>
               </div>
               <div className="overflow-hidden rounded-[1.5rem] bg-canvas shadow-sm">
@@ -290,7 +290,7 @@ export default function TanklessROSystemPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Tankless RO projects</p>
               <h2 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Discuss Your Tankless RO OEM Project</h2>
               <ContactActions className="mt-8">
-                <a href={tanklessInquiryHref} className="contact-action-primary">Request Tankless RO Quote</a>
+                <a href={tanklessInquiryHref} data-quote-request className="contact-action-primary">Request Tankless RO Quote</a>
               </ContactActions>
               <div className="mt-4 flex flex-wrap justify-center gap-3">
                 <a href="/ro-systems" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Back to RO Systems</a>

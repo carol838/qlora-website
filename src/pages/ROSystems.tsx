@@ -162,7 +162,7 @@ export default function ROSystems() {
               </div>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
                 <a href="/oem-private-label" className="button-primary">Start OEM Project</a>
-                <a href="/contact" className="button-secondary">Request a Quote</a>
+                <a href="/contact" data-quote-request className="button-secondary">Request a Quote</a>
               </div>
             </div>
             <div className="lg:col-span-7">
@@ -204,7 +204,7 @@ export default function ROSystems() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Build Your RO Product Line?</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/70">Tell us your requirements and let QLORA support your business growth.</p>
             <ContactActions className="mt-10">
-              <a href="/contact" className="contact-action-primary">Request a Quote</a>
+              <a href="/contact" data-quote-request className="contact-action-primary">Request a Quote</a>
             </ContactActions>
             <div className="mt-4 flex flex-wrap justify-center gap-3">
               <a href="/oem-private-label" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Start OEM Project</a>

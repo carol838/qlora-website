@@ -36,19 +36,6 @@ type CatalogDownloadLinkProps = {
   className?: string
 }
 
-function trackCatalogDownload(catalog: (typeof catalogs)[keyof typeof catalogs], pageType: CatalogDownloadLinkProps['pageType']) {
-  const analyticsWindow = window as typeof window & {
-    gtag?: (command: 'event', eventName: string, parameters: Record<string, string>) => void
-  }
-
-  analyticsWindow.gtag?.('event', 'catalog_download', {
-    catalog_name: catalog.analyticsName,
-    catalog_year: catalog.year,
-    page_type: pageType,
-    page_path: window.location.pathname,
-  })
-}
-
 export default function CatalogDownloadLink({ label, pageType, catalog = 'tanklessRO', className = 'button-secondary' }: CatalogDownloadLinkProps) {
   const selectedCatalog = catalogs[catalog]
 
@@ -58,7 +45,9 @@ export default function CatalogDownloadLink({ label, pageType, catalog = 'tankle
       download={selectedCatalog.fileName}
       className={className}
       aria-label={selectedCatalog.ariaLabel}
-      onClick={() => trackCatalogDownload(selectedCatalog, pageType)}
+      data-catalog-name={selectedCatalog.analyticsName}
+      data-catalog-year={selectedCatalog.year}
+      data-catalog-page-type={pageType}
     >
       {label}
     </a>

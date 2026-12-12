@@ -335,7 +335,7 @@ export default function WaterFiltration() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Find the Right Filter Solution</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/60">Tell us your application, product type or branding needs.</p>
             <ContactActions className="mt-9">
-              <a href="/contact" className="contact-action-primary">Request Quote</a>
+              <a href="/contact" data-quote-request className="contact-action-primary">Request Quote</a>
             </ContactActions>
           </div>
         </section>
