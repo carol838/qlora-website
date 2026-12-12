@@ -4,6 +4,7 @@ import Footer from '../components/Footer'
 import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import quickConnectGuide from '../data/quickConnectInlineFilterGuide.json'
+import koreanStyleGuide from '../data/koreanStyleWaterFilterGuide.json'
 
 const technicalTopics = [
   {
@@ -25,6 +26,15 @@ const technicalTopics = [
 ]
 
 const featuredGuides = [
+  {
+    slug: 'korean-style-water-filter-guide',
+    category: 'Inline Water Filters',
+    title: koreanStyleGuide.headline,
+    excerpt: koreanStyleGuide.description,
+    href: koreanStyleGuide.path,
+    image: koreanStyleGuide.images.hero.src,
+    imageAlt: koreanStyleGuide.images.hero.alt,
+  },
   {
     slug: 'quick-connect-inline-water-filters-guide',
     category: 'Inline Water Filters',

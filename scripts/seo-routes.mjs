@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 const quickConnectGuide = JSON.parse(readFileSync(new URL('../src/data/quickConnectInlineFilterGuide.json', import.meta.url), 'utf8'))
+const koreanStyleGuide = JSON.parse(readFileSync(new URL('../src/data/koreanStyleWaterFilterGuide.json', import.meta.url), 'utf8'))
 const siteUrl = 'https://www.qloratech.com'
 const defaultImage = `${siteUrl}/images/hero-kitchen.webp`
 
@@ -262,6 +263,12 @@ export const indexableRoutes = [
     type: 'article',
     breadcrumbs: [['Technical Knowledge', '/technical-knowledge'], ['Quick-Connect Inline Water Filters Guide', quickConnectGuide.path]],
     schemas: [articleSchema(quickConnectGuide.headline, quickConnectGuide.description, quickConnectGuide.images[0].src, quickConnectGuide.path)],
+  }),
+  route(koreanStyleGuide.path, koreanStyleGuide.title, koreanStyleGuide.description, {
+    image: koreanStyleGuide.images.hero.src,
+    type: 'article',
+    breadcrumbs: [['Technical Knowledge', '/technical-knowledge'], [koreanStyleGuide.shortTitle, koreanStyleGuide.path]],
+    schemas: [articleSchema(koreanStyleGuide.headline, koreanStyleGuide.description, koreanStyleGuide.images.hero.src, koreanStyleGuide.path)],
   }),
   route('/technical-knowledge/tankless-ro-vs-traditional-ro-systems', 'Tankless RO vs Traditional RO Systems | QLORA', 'Compare tankless and traditional tank RO systems in design, water delivery, installation, maintenance and OEM positioning to choose the right solution for your market.', {
     image: '/images/ro-systems/hero-ro-system.webp',

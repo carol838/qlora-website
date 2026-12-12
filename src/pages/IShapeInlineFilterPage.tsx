@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Footer from '../components/Footer'
 import ContactActions from '../components/ContactActions'
+import koreanStyleGuide from '../data/koreanStyleWaterFilterGuide.json'
 import Header from '../components/Header'
 import { absoluteUrl, applySEO } from '../lib/seo'
 
@@ -121,6 +122,7 @@ export default function IShapeInlineFilterPage() {
                 <p>Manufacturers and filter suppliers can discuss different media configurations and confirmed 1/4-inch or 3/8-inch connections for system integration.</p>
                 <p>QLORA supports OEM and private-label cooperation for residential water purifier brands, distributors and replacement filter suppliers.</p>
                 <p>For a compact alternative structure, explore our <a href="/products/korean-style-inline-filter" className="font-semibold text-nordic underline decoration-nordic/30 underline-offset-4">Korean Style U-Shape Inline Filters</a>.</p>
+                <p>Compare both cartridge layouts in the <a href={koreanStyleGuide.path} className="font-semibold text-nordic underline decoration-nordic/30 underline-offset-4">{koreanStyleGuide.shortTitle}</a>.</p>
               </div>
             </div>
             <div className="lg:col-span-7">

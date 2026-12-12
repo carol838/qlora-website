@@ -1,0 +1,287 @@
+{
+  "path": "/technical-knowledge/korean-style-water-filter-guide",
+  "headline": "Korean Style Water Filter Cartridges: A B2B Selection Guide",
+  "shortTitle": "Korean Style Water Filter Cartridge Selection Guide",
+  "title": "Korean Style Water Filter Cartridges: U-Type & I-Type Guide | QLORA",
+  "description": "Learn how to select Korean style water filter cartridges, including U-type and I-type designs, quick-connect fittings, filter sizes and OEM configurations.",
+  "intro": [
+    "Korean style water filter cartridges are widely used in household water purifiers, under-sink filtration systems and compact drinking water appliances.",
+    "For importers, distributors and OEM buyers, selecting the right cartridge involves filtration media, connection design, dimensions and system compatibility."
+  ],
+  "images": {
+    "hero": {
+      "src": "/images/technical-knowledge/korean-style-water-filter-guide/korean-style-water-filtration-system.webp",
+      "alt": "Illustrated water purifier with five U-type inline cartridges inside the cabinet",
+      "width": 1254,
+      "height": 1254
+    },
+    "comparison": {
+      "src": "/images/technical-knowledge/korean-style-water-filter-guide/u-type-vs-i-type-water-filter.webp",
+      "alt": "U-type cartridge with both ports at one end beside an I-type cartridge with ports at opposite ends",
+      "width": 1536,
+      "height": 1024
+    },
+    "media": {
+      "src": "/images/products/korean-style-inline-filter/u-shape-inline-filter-set.png",
+      "alt": "Four U-type cartridges labeled sediment, granular activated carbon, carbon block and post carbon",
+      "width": 1398,
+      "height": 1125
+    },
+    "stages": {
+      "src": "/images/technical-knowledge/korean-style-water-filter-guide/korean-style-multi-stage-filter-configurations.webp",
+      "alt": "Example five-stage RO and four-stage UF cartridge sequences",
+      "width": 1774,
+      "height": 887
+    }
+  },
+  "sections": [
+    {
+      "id": "cartridge-design",
+      "title": "What Is a Korean Style Water Filter Cartridge?",
+      "blocks": [
+        {
+          "paragraph": "A Korean style water filter cartridge typically features a sealed inline housing with integrated filtration media and water connections."
+        },
+        {
+          "paragraph": "Unlike conventional filter cartridges that require a separate housing, these cartridges are generally replaced as complete units."
+        },
+        {
+          "paragraph": "Common design features include:"
+        },
+        {
+          "items": [
+            "Integrated filter housing",
+            "Compact inline construction",
+            "Quick-connect fittings",
+            "Multiple filtration media options",
+            "Convenient cartridge replacement",
+            "Custom branding and labeling options"
+          ]
+        },
+        {
+          "paragraph": "The term \"Korean style\" refers to the cartridge design rather than its country of manufacture."
+        }
+      ]
+    },
+    {
+      "id": "u-type-vs-i-type",
+      "title": "U-Type vs. I-Type Water Filter Cartridges",
+      "blocks": [
+        {
+          "paragraph": "Connection layout is one of the most important considerations when selecting inline water filters."
+        },
+        {
+          "paragraph": "The appropriate design depends on the available installation space, tubing arrangement and existing water purifier structure."
+        },
+        {
+          "paragraph": "Both configurations can support different filtration media, depending on the cartridge design and system requirements."
+        }
+      ]
+    },
+    {
+      "id": "sizes-and-connections",
+      "title": "Understanding Filter Sizes and Connections",
+      "blocks": [
+        {
+          "paragraph": "Korean style inline water filters are available in different housing sizes and connection configurations."
+        },
+        {
+          "paragraph": "When sourcing replacement cartridges, buyers should confirm:"
+        },
+        {
+          "items": [
+            "Overall cartridge length",
+            "Housing diameter",
+            "Inlet and outlet positions",
+            "Tubing and connection sizes",
+            "Available installation space",
+            "Flow direction",
+            "Operating pressure requirements"
+          ]
+        },
+        {
+          "paragraph": "Nominal sizes, such as 10-inch filters, may not represent the exact overall cartridge dimensions."
+        },
+        {
+          "paragraph": "Similarly, cartridges with comparable external dimensions may use different connection structures. Buyers should always verify technical drawings or physical samples before placing replacement filter orders."
+        }
+      ]
+    },
+    {
+      "id": "filtration-media",
+      "title": "Choosing the Right Filtration Media",
+      "blocks": [
+        {
+          "paragraph": "Korean style water filter cartridges can be configured with different filtration materials to meet specific water treatment requirements."
+        },
+        {
+          "heading": "PP Sediment Filter"
+        },
+        {
+          "paragraph": "Typically used as a pre-filtration stage to reduce suspended particles such as sediment, sand and rust."
+        },
+        {
+          "heading": "Granular Activated Carbon (GAC / UDF)"
+        },
+        {
+          "paragraph": "Commonly used to reduce chlorine, unpleasant tastes and odors, depending on the carbon material and operating conditions."
+        },
+        {
+          "heading": "Carbon Block Filter (CTO)"
+        },
+        {
+          "paragraph": "Combines activated carbon adsorption with a compact block structure and is commonly used in drinking water filtration systems."
+        },
+        {
+          "heading": "Ultrafiltration (UF)"
+        },
+        {
+          "paragraph": "Uses membrane filtration to reduce certain suspended particles and microorganisms, depending on membrane specifications and validated performance."
+        },
+        {
+          "heading": "Reverse Osmosis (RO)"
+        },
+        {
+          "paragraph": "Uses a semi-permeable membrane to reduce dissolved substances in water. RO cartridges require compatible system pressure, connections and wastewater arrangements."
+        },
+        {
+          "heading": "Post Carbon Filter"
+        },
+        {
+          "paragraph": "Typically installed as a final filtration stage to improve drinking water taste and odor."
+        },
+        {
+          "paragraph": "The final media configuration should be selected according to source water quality, treatment objectives and system design."
+        }
+      ]
+    },
+    {
+      "id": "multi-stage",
+      "title": "Multi-Stage Filter Configurations",
+      "blocks": [
+        {
+          "paragraph": "Rather than sourcing individual cartridges separately, water purifier brands may benefit from developing a coordinated multi-stage replacement filter set."
+        },
+        {
+          "paragraph": "Common configuration examples include:"
+        },
+        {
+          "paragraph": "RO Filtration System"
+        },
+        {
+          "paragraph": "PP Sediment → Activated Carbon → Carbon Block → RO Membrane → Post Carbon"
+        },
+        {
+          "paragraph": "UF Filtration System"
+        },
+        {
+          "paragraph": "PP Sediment → Activated Carbon → UF Membrane → Post Carbon"
+        },
+        {
+          "paragraph": "These are illustrative configurations. The actual filtration sequence and cartridge compatibility should be confirmed for each water purifier model."
+        },
+        {
+          "paragraph": "A coordinated filter set can also help distributors simplify replacement filter inventory and develop recurring aftermarket sales."
+        }
+      ]
+    },
+    {
+      "id": "oem",
+      "title": "OEM and Private Label Considerations",
+      "blocks": [
+        {
+          "paragraph": "For water purifier brands and wholesale distributors, cartridge selection is also a commercial decision."
+        },
+        {
+          "paragraph": "Important OEM considerations include:"
+        },
+        {
+          "items": [
+            "Cartridge housing design",
+            "Connection compatibility",
+            "Filtration media configuration",
+            "Custom logo and product labels",
+            "Replacement filter identification",
+            "Packaging requirements",
+            "Long-term replacement supply"
+          ]
+        },
+        {
+          "paragraph": "Maintaining consistent cartridge specifications is particularly important when developing a branded water purifier product line."
+        }
+      ]
+    },
+    {
+      "id": "buyer-checklist",
+      "title": "A Practical Checklist for Wholesale Buyers",
+      "blocks": [
+        {
+          "paragraph": "Before requesting a quotation, prepare the following information:"
+        },
+        {
+          "items": [
+            "Required U-type or I-type configuration",
+            "Cartridge dimensions",
+            "Connection specifications",
+            "Required filtration media",
+            "Target application",
+            "Expected order quantity",
+            "Branding and packaging requirements"
+          ]
+        },
+        {
+          "paragraph": "If you are sourcing replacement filters for an existing water purifier, providing photographs, technical drawings or physical samples can help identify suitable options."
+        }
+      ]
+    }
+  ],
+  "table": [
+    [
+      "Feature",
+      "U-Type Filter",
+      "I-Type Filter"
+    ],
+    [
+      "Connection layout",
+      "Inlet and outlet at the same end",
+      "Inlet and outlet at opposite ends"
+    ],
+    [
+      "Installation",
+      "Compact system layouts",
+      "Straight inline arrangements"
+    ],
+    [
+      "Tubing arrangement",
+      "Connections concentrated at one end",
+      "Connections distributed across both ends"
+    ],
+    [
+      "Typical applications",
+      "Integrated water purifiers",
+      "Inline and multi-stage filtration systems"
+    ]
+  ],
+  "faq": [
+    {
+      "question": "Are all Korean style water filter cartridges interchangeable?",
+      "answer": "No. Housing dimensions, connection sizes, flow direction and internal filtration structures may vary between models."
+    },
+    {
+      "question": "What is the difference between U-type and I-type filters?",
+      "answer": "U-type filters generally have their inlet and outlet at the same end, while I-type filters have connections at opposite ends."
+    },
+    {
+      "question": "Can Korean style cartridges be supplied with different filtration media?",
+      "answer": "Yes. Depending on the cartridge design, options may include PP sediment, activated carbon, carbon block, UF and other filtration configurations."
+    },
+    {
+      "question": "Are 10-inch Korean style filters a universal size?",
+      "answer": "No. Nominal size descriptions do not guarantee identical external dimensions or connection compatibility."
+    },
+    {
+      "question": "Can Korean style filters be customized for private-label projects?",
+      "answer": "QLORA supports OEM and private-label discussions covering cartridge configurations, branding and replacement filter supply."
+    }
+  ]
+}
