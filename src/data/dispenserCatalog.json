@@ -1,0 +1,22 @@
+{
+  "businessTypes": [
+    "Distributor / Wholesaler",
+    "Brand Owner",
+    "Importer",
+    "HoReCa / Commercial Buyer",
+    "Manufacturer / OEM Partner",
+    "Other"
+  ],
+  "interests": [
+    "Sparkling Water Dispensers",
+    "Conventional Water Dispensers",
+    "Commercial Water Dispensers",
+    "OEM & Private Label",
+    "Other"
+  ],
+  "sources": [
+    "/",
+    "/water-dispensers",
+    "/technical-knowledge/water-dispenser-b2b-buyers-guide"
+  ]
+}

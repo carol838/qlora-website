@@ -1,3 +1,5 @@
+import DispenserCatalog from './DispenserCatalog'
+
 const catalogs = {
   tanklessRO: {
     href: '/catalogs/QLORA-Tankless-RO-Systems-Catalog-2026.pdf',
@@ -13,13 +15,6 @@ const catalogs = {
     year: '2026',
     ariaLabel: 'Download QLORA Shower Solutions Catalog 2026',
   },
-  waterDispenserSolutions: {
-    href: '/catalogs/QLORA-Water-Dispenser-Solutions-Catalog-2026.pdf',
-    fileName: 'QLORA-Water-Dispenser-Solutions-Catalog-2026.pdf',
-    analyticsName: 'water_dispenser_solutions',
-    year: '2026',
-    ariaLabel: 'Download QLORA Water Dispenser Solutions Catalog 2026',
-  },
   waterFiltration: {
     href: '/catalogs/QLORA-Filter-Solutions-Catalog-2026.pdf',
     fileName: 'QLORA-Filter-Solutions-Catalog-2026.pdf',
@@ -32,11 +27,12 @@ const catalogs = {
 type CatalogDownloadLinkProps = {
   label: string
   pageType: 'homepage' | 'ro_systems' | 'tankless_ro' | 'shower_solutions' | 'water_dispensers' | 'water_filtration' | 'technical_knowledge' | 'product_detail'
-  catalog?: keyof typeof catalogs
+  catalog?: keyof typeof catalogs | 'waterDispenserSolutions'
   className?: string
 }
 
 export default function CatalogDownloadLink({ label, pageType, catalog = 'tanklessRO', className = 'button-secondary' }: CatalogDownloadLinkProps) {
+  if (catalog === 'waterDispenserSolutions') return <DispenserCatalog className={className} location={pageType} />
   const selectedCatalog = catalogs[catalog]
 
   return (

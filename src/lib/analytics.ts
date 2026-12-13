@@ -1,4 +1,5 @@
 type AnalyticsEvent = 'generate_lead' | 'whatsapp_click' | 'email_click' | 'catalog_download' | 'quote_request_click'
+  | 'catalog_request_open' | 'catalog_request_submit'
 
 const productGroups = [
   ['RO Systems', ['tankless-ro-system', 'under-sink-ro-system', 'slim-tankless-ro-system', 'smart-display-tankless-ro-system', 'tds-monitoring-tankless-ro-system', 'dual-tds-display-tankless-ro-system']],
