@@ -179,25 +179,6 @@ export default function IShapeInlineFilterPage() {
           </div>
         </section>
 
-        <section className="py-14 md:py-20">
-          <div className="shell">
-            <div className="mx-auto max-w-3xl text-center">
-              <p className="eyebrow">B2B customization</p>
-              <h2 className="headline mt-5">OEM &amp; Private Label Inline Filter Solutions</h2>
-              <p className="body-copy mx-auto mt-6 max-w-2xl">Current samples use factory labels. QLORA branding and customer-specific labels can be arranged for suitable OEM projects after the product direction is confirmed.</p>
-            </div>
-            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-5">
-              {oemOptions.map(([title, copy]) => (
-                <article key={title} className="rounded-[1.5rem] border border-line bg-white/60 p-6 shadow-sm">
-                  <h3 className="text-lg font-semibold leading-7">{title}</h3>
-                  <p className="mt-3 text-sm leading-6 text-ink/58">{copy}</p>
-                </article>
-              ))}
-            </div>
-            <div className="mt-9 text-center"><a href="/oem-private-label" className="button-secondary">Explore OEM &amp; Private Label Support</a></div>
-          </div>
-        </section>
-
         <section id="system-applications" className="bg-mist py-14 md:py-20" aria-labelledby="system-applications-title">
           <div className="shell space-y-12 md:space-y-16">
             <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
@@ -250,6 +231,25 @@ export default function IShapeInlineFilterPage() {
               <p className="body-copy mx-auto mt-4 max-w-2xl">Looking for individual replacement cartridges or a customized multi-stage filtration system? Contact QLORA to discuss filtration media, connection types, system configurations and private-label requirements.</p>
               <a href={inquiryHref + '#inquiry-form'} data-quote-request className="button-primary mt-6">Discuss Your Filter Configuration</a>
             </div>
+          </div>
+        </section>
+
+        <section className="py-14 md:py-20">
+          <div className="shell">
+            <div className="mx-auto max-w-3xl text-center">
+              <p className="eyebrow">B2B customization</p>
+              <h2 className="headline mt-5">OEM &amp; Private Label Inline Filter Solutions</h2>
+              <p className="body-copy mx-auto mt-6 max-w-2xl">Current samples use factory labels. QLORA branding and customer-specific labels can be arranged for suitable OEM projects after the product direction is confirmed.</p>
+            </div>
+            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-5">
+              {oemOptions.map(([title, copy]) => (
+                <article key={title} className="rounded-[1.5rem] border border-line bg-white/60 p-6 shadow-sm">
+                  <h3 className="text-lg font-semibold leading-7">{title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-ink/58">{copy}</p>
+                </article>
+              ))}
+            </div>
+            <div className="mt-9 text-center"><a href="/oem-private-label" className="button-secondary">Explore OEM &amp; Private Label Support</a></div>
           </div>
         </section>
 
