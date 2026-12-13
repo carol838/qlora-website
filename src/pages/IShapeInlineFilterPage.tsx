@@ -32,11 +32,12 @@ const oemOptions = [
   ['B2B supply support', 'Support is available for water purifier brands, manufacturers, distributors and replacement filter suppliers.'],
 ]
 
-const applications = [
-  'Household water purifiers',
-  'Under-sink drinking water filtration systems',
-  'Residential water purification equipment',
-  'Replacement filter programs for water purifier brands',
+const ufStages = ['PP Sediment', 'GAC Pre Carbon', 'UF Membrane', 'Post Carbon']
+
+const integrationOptions = [
+  'Open-frame mounting plate configuration',
+  'Optional protective enclosure',
+  'Flexible OEM and private-label configurations',
 ]
 
 const faqs = [
@@ -197,15 +198,57 @@ export default function IShapeInlineFilterPage() {
           </div>
         </section>
 
-        <section className="bg-mist py-14 md:py-20">
-          <div className="shell grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
-            <div className="lg:col-span-5">
-              <p className="eyebrow">Residential use</p>
-              <h2 className="headline mt-5">Applications</h2>
-              <p className="body-copy mt-6">Application discussions focus on compatible residential water purification equipment and replacement filter programs.</p>
+        <section id="system-applications" className="bg-mist py-14 md:py-20" aria-labelledby="system-applications-title">
+          <div className="shell space-y-12 md:space-y-16">
+            <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+              <figure className="min-w-0 rounded-[2rem] border border-line bg-white p-3 shadow-soft sm:p-5">
+                <img src={`${imageBase}/i-type-4-stage-under-sink-uf-system.webp`} alt="Four-stage under-sink UF water filtration system with I-type inline filter cartridges and alternating installation orientations." className="h-auto w-full rounded-[1.25rem] object-contain" loading="lazy" decoding="async" width="1448" height="1086" />
+              </figure>
+              <div className="min-w-0">
+                <p className="eyebrow">System applications</p>
+                <h2 id="system-applications-title" className="headline mt-5">Multi-Stage Installation &amp; Flow Direction</h2>
+                <p className="body-copy mt-6">I-type inline water filter cartridges feature inlet and outlet connections at opposite ends, making them suitable for compact multi-stage under-sink water filtration systems.</p>
+                <div className="mt-6 space-y-3 text-base leading-7 text-ink/70">
+                  <h3 className="text-xl font-semibold text-ink">Flexible Multi-Stage Configuration</h3>
+                  <p>A typical four-stage UF water filtration system combines sediment filtration, activated carbon filtration, ultrafiltration and post-carbon treatment.</p>
+                  <p>The filtration media combination can be adapted to different water treatment requirements and OEM project needs.</p>
+                  <h3 className="pt-3 text-xl font-semibold text-ink">Water Flow Direction &amp; Alternating Installation</h3>
+                  <p>Each cartridge features a water flow direction arrow on its label to guide correct installation.</p>
+                  <p>In multi-stage systems, alternating cartridges may be installed in opposite orientations, where permitted, to create a compact, serpentine water flow path. This arrangement helps reduce tubing length and simplify connections between filtration stages.</p>
+                  <p>Inverted installation does not mean reversed water flow. Always follow the flow direction indicated on each cartridge and its permitted mounting orientation.</p>
+                </div>
+                <h3 id="uf-sequence-title" className="mt-6 text-xl font-semibold">Example Filtration Sequence</h3>
+                <ol aria-labelledby="uf-sequence-title" className="mt-3 grid grid-cols-4 gap-3 sm:gap-5">
+                  {ufStages.map((stage, index) => (
+                    <li key={stage} className="relative flex min-w-0 flex-col items-center justify-center rounded-xl border border-line bg-white/80 px-1 py-2.5 text-center text-xs font-medium leading-4 text-ink sm:px-2">
+                      <span className="text-nordic" aria-hidden="true">{index + 1}</span>
+                      <span>{stage}</span>
+                      {index < ufStages.length - 1 && <span aria-hidden="true" className="absolute left-full top-1/2 w-3 -translate-y-1/2 text-center text-nordic sm:w-5">→</span>}
+                    </li>
+                  ))}
+                </ol>
+              </div>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
-              {applications.map((application) => <article key={application} className="rounded-[1.5rem] border border-line bg-white/70 p-6 shadow-sm"><h3 className="text-lg font-semibold leading-7">{application}</h3></article>)}
+
+            <div className="grid items-center gap-8 border-t border-line pt-10 md:pt-14 lg:grid-cols-2 lg:gap-12">
+              <div>
+                <h3 className="text-2xl font-semibold tracking-tight md:text-3xl">Flexible System Integration Options</h3>
+                <p className="body-copy mt-4">Multi-stage inline water filtration systems can be assembled on a simple mounting plate for direct under-sink installation or integrated into a compact protective enclosure for a clean, finished appearance.</p>
+                <p className="body-copy mt-4">Flexible cartridge combinations and enclosure options can be discussed based on specific OEM and private-label project requirements.</p>
+                <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-6 text-ink/70">
+                  {integrationOptions.map((feature) => <li key={feature}>{feature}</li>)}
+                </ul>
+                <p className="mt-4 text-sm leading-6 text-ink/70">Final enclosure selection depends on cartridge dimensions, connection layout and project requirements.</p>
+              </div>
+              <figure className="mx-auto w-full max-w-sm rounded-[2rem] border border-line bg-white p-3 shadow-soft sm:p-5">
+                <img src={`${imageBase}/inline-water-filtration-system-black-enclosure.webp`} alt="Compact black enclosure option for multi-stage inline water filtration systems." className="h-auto w-full rounded-[1.25rem] object-contain" loading="lazy" decoding="async" width="1199" height="1312" />
+              </figure>
+            </div>
+
+            <div className="rounded-[2rem] border border-line bg-white/70 px-6 py-9 text-center sm:px-10">
+              <h3 className="text-2xl font-semibold tracking-tight md:text-3xl">Build Your Own Filtration Configuration</h3>
+              <p className="body-copy mx-auto mt-4 max-w-2xl">Looking for individual replacement cartridges or a customized multi-stage filtration system? Contact QLORA to discuss filtration media, connection types, system configurations and private-label requirements.</p>
+              <a href={inquiryHref + '#inquiry-form'} data-quote-request className="button-primary mt-6">Discuss Your Filter Configuration</a>
             </div>
           </div>
         </section>
