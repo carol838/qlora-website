@@ -15,6 +15,11 @@ function parseLead(body) {
   if (!lead.contact || !lead.company || !lead.country || !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(lead.email)) return
   if (!options.businessTypes.includes(lead.businessType) || !options.sources.includes(lead.source)) return
   if (lead.interest && !options.interests.includes(lead.interest)) return
+  // Reserved, non-deliverable address for synthetic acceptance checks only.
+  if (lead.email === 'catalog-qa@example.invalid' && lead.company === 'QLORA TEST') {
+    lead.lead_source = 'catalog_download_test'
+    lead.is_test = true
+  }
   return lead
 }
 
@@ -26,15 +31,18 @@ export default async function catalog(req, res) {
   if (!req.headers['content-type']?.startsWith('application/json')) return res.status(415).end()
   const lead = parseLead(req.body)
   if (!lead) return res.status(400).end()
-  const { SUPABASE_URL: base, SUPABASE_SERVICE_ROLE_KEY: key } = process.env
-  if (!base || !key) return res.status(503).end()
+  const { SUPABASE_URL: base, SUPABASE_SECRET_KEY: key } = process.env
+  if (!base?.startsWith('https://') || !key?.startsWith('sb_secret_') || key === 'sb_secret_') {
+    return res.status(503).end()
+  }
   const id = req.body.id
   const ip = req.headers['x-vercel-forwarded-for'] || req.socket.remoteAddress
   const bucket = createHmac('sha256', key).update(ip).digest('hex')
   async function post(path, body) {
     const response = await fetch(base + path, {
       method: 'POST',
-      headers: { apikey: key, Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
+      redirect: 'error',
+      headers: { apikey: key, 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(8000),
     })
@@ -43,28 +51,15 @@ export default async function catalog(req, res) {
   }
 
   try {
-    const record = await post('/rest/v1/rpc/request_catalog', { request_id: id, details: lead, bucket })
+    const record = await post('/rest/v1/rpc/enqueue_catalog', { submission_id: id, details: lead, bucket })
     if (record.status === 'limited') return res.status(429).end()
-    if (record.status === 'busy') return res.status(409).end()
-    if (record.status === 'notify') {
-      const mail = await fetch('https://formsubmit.co/ajax/carol.qloratech@gmail.com', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json', Referer: 'https://www.qloratech.com/' },
-        body: JSON.stringify({ _subject: '[QLORA] New Water Dispenser Catalog Request',
-          ...lead, request_id: id, submitted_at: record.created_at }),
-        signal: AbortSignal.timeout(10000),
-      })
-      if (!mail.ok || String((await mail.json()).success) !== 'true') throw new Error('Notification failed')
-      const saved = await post('/rest/v1/rpc/catalog_notified', { request_id: id })
-      if (saved !== true) throw new Error('Notification state unavailable')
-    } else if (record.status !== 'sent') {
-      return res.status(400).end()
-    }
-
-    const path = '/object/sign/catalogs/QLORA_Water_Dispenser_Catalog_2027_Final.pdf'
+    if (record.status !== 'saved' || !record.request_id) return res.status(400).end()
+    const path = '/object/sign/catalogs/' + encodeURIComponent(options.fileName)
     const { signedURL } = await post('/storage/v1' + path, { expiresIn: 900 })
-    if (!signedURL?.startsWith(path + '?token=')) throw new Error('Missing authorization')
-    return res.status(200).json({ url: base + '/storage/v1' + signedURL })
+    if (!signedURL?.replaceAll(' ', '%20').startsWith(path + '?token=')) throw new Error('Missing authorization')
+    const token = new URLSearchParams(signedURL.split('?')[1]).get('token')
+    if (!token) throw new Error('Empty authorization')
+    return res.status(200).json({ requestId: record.request_id, url: '/api/catalog-file', token, test: !!lead.is_test })
   } catch {
     return res.status(503).end()
   }

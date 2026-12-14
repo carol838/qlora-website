@@ -1,12 +1,12 @@
 import { useId, useRef, useState, type FormEvent } from 'react'
 import { trackEvent } from '../lib/analytics'
 import { contactMailto } from '../lib/contact'
-import { businessTypes, interests } from '../data/dispenserCatalog.json'
+import { businessTypes, interests, fileName } from '../data/dispenserCatalog.json'
 
 const control = 'mt-1 w-full min-w-0 rounded-xl border border-line bg-white px-3 py-2 text-base font-normal text-ink focus:outline-nordic'
 const countries = 'AE AR AT AU BD BE BR CA CH CL CN CO CZ DE DK EG ES FI FR GB GR HK HU ID IE IL IN IT JP KE KR KW MA MX MY NG NL NO NZ OM PE PH PK PL PT QA RO SA SE SG TH TR TW US VN ZA'.split(' ')
 
-type Access = { url: string; expires: number }
+type Access = { url: string; token: string; expires: number; test: boolean }
 
 export default function DispenserCatalog({ className, location }: { className: string; location: string }) {
   const dialog = useRef<HTMLDialogElement>(null)
@@ -34,16 +34,24 @@ export default function DispenserCatalog({ className, location }: { className: s
   }
 
   async function download(grant: Access) {
-    const response = await fetch(grant.url, { referrerPolicy: 'no-referrer', cache: 'no-store' })
+    const response = await fetch(grant.url, {
+      headers: { Authorization: 'Bearer ' + grant.token },
+      referrerPolicy: 'no-referrer', cache: 'no-store', redirect: 'error',
+    })
+    if (response.status === 403) {
+      setAccess(undefined)
+      setError('Your download link expired. Please submit a new request.')
+      return
+    }
     if (!response.ok) throw new Error()
     const pdf = await response.blob()
     if (await pdf.slice(0, 5).text() !== '%PDF-') throw new Error()
     const link = document.createElement('a')
     link.href = URL.createObjectURL(pdf)
-    link.download = 'QLORA_Water_Dispenser_Catalog_2027_Final.pdf'
+    link.download = fileName
     link.click()
     window.setTimeout(() => URL.revokeObjectURL(link.href), 60000)
-    track('catalog_download')
+    if (!grant.test) track('catalog_download')
   }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -78,11 +86,11 @@ export default function DispenserCatalog({ className, location }: { className: s
           else setError('We could not process your request. Please retry in one minute.')
           return
         }
-        const { url } = await response.json()
-        if (!url) throw new Error()
-        grant = { url, expires: Date.now() + 900000 }
+        const { url, token, requestId, test } = await response.json()
+        if (url !== '/api/catalog-file' || !token || !requestId) throw new Error()
+        grant = { url, token, expires: Date.now() + 900000, test }
         setAccess(grant)
-        track('catalog_request_submit')
+        if (!test) track('catalog_request_submit')
       }
       await download(grant)
     } catch {
