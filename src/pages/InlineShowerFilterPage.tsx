@@ -102,7 +102,7 @@ export default function InlineShowerFilterPage() {
               <p className="body-copy mt-7 max-w-xl">A compact inline shower filter platform for distributors, importers, retailers and private-label brands, with 20-stage as the featured commercial configuration.</p>
               <p className="mt-4 max-w-xl text-base leading-7 text-ink/55">15-stage and 25-stage alternatives remain available for different media, positioning and project requirements.</p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                <a href="/contact" data-quote-request className="button-primary">Get Wholesale Quote</a>
+                <a href="/contact?product=inline-shower-filter" data-quote-request className="button-primary">Get Wholesale Quote</a>
               </div>
               <p className="mt-4 text-sm leading-6 text-ink/50">Ask about 15-stage, 20-stage and 25-stage configurations.</p>
             </div>
@@ -165,7 +165,7 @@ export default function InlineShowerFilterPage() {
               <p className="body-copy mt-6 max-w-xl">Available in 15-stage, 20-stage and 25-stage filtration configurations to support different market positioning and project requirements.</p>
               <p className="mt-5 max-w-xl text-base leading-7 text-ink/55">Different configurations use different combinations and quantities of filtration media. Detailed media specifications are available upon request.</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <a href="/contact" data-quote-request className="button-primary">Discuss Filter Configuration</a>
+                <a href="/contact?product=inline-shower-filter" data-quote-request className="button-primary">Discuss Filter Configuration</a>
                 <a href="/technical-knowledge/shower-filter-media-guide" className="button-secondary">Learn About Shower Filter Media</a>
               </div>
             </div>
@@ -259,7 +259,7 @@ export default function InlineShowerFilterPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/50">Start a conversation</p>
             <h2 className="headline mx-auto mt-5 max-w-3xl">Ready to Discuss Inline Shower Filter?</h2>
             <ContactActions className="mt-10">
-              <a href="/contact" data-quote-request className="contact-action-primary">Get Wholesale Quote</a>
+              <a href="/contact?product=inline-shower-filter" data-quote-request className="contact-action-primary">Get Wholesale Quote</a>
             </ContactActions>
             <div className="mt-4 flex flex-wrap justify-center gap-3">
               <a href="/oem-private-label" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Explore OEM Support</a>

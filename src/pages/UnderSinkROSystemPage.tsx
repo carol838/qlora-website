@@ -131,7 +131,7 @@ export default function UnderSinkROSystemPage() {
                 </div>
 
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                  <a href="/contact" data-quote-request className="button-primary">Request Quote</a>
+                  <a href="/contact?product=ro-systems" data-quote-request className="button-primary">Request Quote</a>
                   <a href="/oem-private-label" className="button-secondary">OEM Service</a>
                 </div>
               </div>
@@ -236,7 +236,7 @@ export default function UnderSinkROSystemPage() {
                 </p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <a href="/oem-private-label" className="button-primary">OEM Service</a>
-                  <a href="/contact" data-quote-request className="button-secondary">Request Quote</a>
+                  <a href="/contact?product=ro-systems" data-quote-request className="button-secondary">Request Quote</a>
                 </div>
               </div>
               <div className="aspect-[4/3] rounded-[28px] bg-canvas p-4">
@@ -292,7 +292,7 @@ export default function UnderSinkROSystemPage() {
             <div className="rounded-[2rem] bg-ink px-6 py-14 text-center text-white md:px-12 md:py-16">
               <h2 className="mx-auto max-w-3xl text-4xl font-semibold tracking-[-0.04em] md:text-5xl">Looking for a Reliable RO Manufacturing Partner?</h2>
               <ContactActions className="mt-8">
-                <a href="/contact" data-quote-request className="contact-action-primary">Request Quote</a>
+                <a href="/contact?product=ro-systems" data-quote-request className="contact-action-primary">Request Quote</a>
               </ContactActions>
             </div>
           </div>

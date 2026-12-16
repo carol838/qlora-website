@@ -68,7 +68,7 @@ export default function OEMPrivateLabel() {
                 </p>
                 <div className="mt-10 flex flex-wrap gap-3">
                   <a href="#oem-inquiry" className="button-primary">Start OEM Project</a>
-                  <a href="/contact" data-quote-request className="button-secondary">Request a Quote</a>
+                  <a href="/contact?product=oem-private-label" data-quote-request className="button-secondary">Request a Quote</a>
                 </div>
               </div>
             </div>
@@ -158,7 +158,7 @@ export default function OEMPrivateLabel() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Let&apos;s Build Your Product Line</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/65">Tell us about your project and we&apos;ll help create the right filtration solution for your market.</p>
             <ContactActions className="mt-10">
-              <a href="/contact" data-quote-request className="contact-action-primary">Start OEM Project</a>
+              <a href="/contact?product=oem-private-label" data-quote-request className="contact-action-primary">Start OEM Project</a>
             </ContactActions>
           </div>
         </section>

@@ -15,7 +15,43 @@ const reasons = [
 
 const defaultInquirySubject = 'New QLORA Website Inquiry'
 
+const interests = {
+  'ro-systems': 'RO Systems',
+  'tankless-ro-system': 'Tankless RO Systems',
+  'replacement-filters': 'Replacement Filters',
+  'inline-water-filters': 'Inline Water Filters',
+  'i-shape-inline-filter': 'I-Shape Inline Filters',
+  'korean-style-inline-filter': 'Korean Style U-Shape Inline Filters',
+  'refrigerator-water-filter': 'Refrigerator Filters',
+  'coffee-machine-filter': 'Coffee Machine Filters',
+  'shower-products': 'Shower Products',
+  'inline-shower-filter': 'Shower Filters',
+  'water-dispensers': 'Water Dispensers',
+  'oem-private-label': 'OEM & Private Label',
+}
+
+const defaultInterest = interests['korean-style-inline-filter']
+
+function getInterest(params: URLSearchParams) {
+  const product = (params.get('product') || params.get('product_interest') || '').trim().toLowerCase()
+  const match = Object.entries(interests).find(([slug, label]) => slug === product || label.toLowerCase() === product)
+  if (match) return match[1]
+  if (product === 'shower-filter') return interests['inline-shower-filter']
+  if (product === 'ro' || product === 'under-sink-ro-system') return interests['ro-systems']
+  if (/^qd-[a-z]+-\d+$/.test(product)) return interests['water-dispensers']
+
+  // Existing quote links carry the product in their subject.
+  const subject = params.get('subject')?.trim() || ''
+  if (/^Tankless RO\b/i.test(subject)) return interests['tankless-ro-system']
+  if (/^RO Systems?\b/i.test(subject)) return interests['ro-systems']
+  if (/^I-Shape Inline Filter/i.test(subject)) return interests['i-shape-inline-filter']
+  if (/^Inline Water Filters/i.test(subject)) return interests['inline-water-filters']
+  if (/^QL-WD01\b/i.test(subject)) return interests['water-dispensers']
+  return defaultInterest
+}
+
 export default function ContactPage() {
+  const [interest, setInterest] = useState(defaultInterest)
   const [submitted, setSubmitted] = useState(false)
   const [submitError, setSubmitError] = useState(false)
   const [submitting, setSubmitting] = useState(false)
@@ -40,6 +76,7 @@ export default function ContactPage() {
     })
 
     const searchParams = new URLSearchParams(window.location.search)
+    setInterest(getInterest(searchParams))
     const requestedSubject = searchParams.get('subject')?.trim()
     const requestedMessage = searchParams.get('message')?.trim()
 
@@ -166,17 +203,8 @@ export default function ContactPage() {
               </div>
 
               <label className="text-sm font-medium text-ink/75">Product Interest
-                <select name="product_interest" required className="mt-2 min-h-12 w-full rounded-xl border border-line bg-canvas px-4 outline-none transition focus:border-nordic">
-                  <option>RO Systems</option>
-                  <option>Tankless RO Systems</option>
-                  <option>Replacement Filters</option>
-                  <option>Inline Water Filters</option>
-                  <option>I-Shape Inline Filters</option>
-                  <option>Korean Style U-Shape Inline Filters</option>
-                  <option>Refrigerator Filters</option>
-                  <option>Coffee Machine Filters</option>
-                  <option>Shower Filters</option>
-                  <option>OEM & Private Label</option>
+                <select name="product_interest" value={interest} onChange={(event) => setInterest(event.target.value)} required className="mt-2 min-h-12 w-full rounded-xl border border-line bg-canvas px-4 outline-none transition focus:border-nordic">
+                  {Object.values(interests).map(label => <option key={label}>{label}</option>)}
                 </select>
               </label>
 

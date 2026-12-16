@@ -1,3 +1,4 @@
+import { koreanFilterInquiryHref } from '../lib/contact'
 import { useEffect } from 'react'
 import Footer from '../components/Footer'
 import ContactActions from '../components/ContactActions'
@@ -9,9 +10,6 @@ const pagePath = '/products/korean-style-inline-filter'
 const imageBase = '/images/products/korean-style-inline-filter'
 const pageTitle = 'Korean-Style Inline Water Filter | QLORA'
 const pageDescription = 'Source 296 mm Korean-style U-shape inline cartridges with 1/4" or 3/8" connections for compatible water purifiers. Wholesale and OEM options from QLORA.'
-const inquirySubject = 'Korean Style U-Shape Inline Filter Inquiry'
-const inquiryMessage = 'I would like to discuss your Korean Style U-Shape Inline Filter products, including connection options, filter media configurations and OEM/private label requirements.'
-const inquiryHref = `/contact?subject=${encodeURIComponent(inquirySubject)}&message=${encodeURIComponent(inquiryMessage)}`
 
 const highlights = ['U-Shape Design', '296 mm Length', '1/4" & 3/8" Connections', 'OEM & Private Label Available']
 
@@ -104,7 +102,7 @@ export default function KoreanStyleInlineFilterPage() {
                   {highlights.map((item) => <span key={item} className="rounded-full border border-line bg-white/60 px-4 py-2 text-sm font-medium text-ink/65">{item}</span>)}
                 </div>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a href={inquiryHref} data-quote-request className="button-primary">Request a Wholesale Quote</a>
+                  <a href={koreanFilterInquiryHref} data-quote-request className="button-primary">Request a Wholesale Quote</a>
                   <a href="#dimensions-connections" className="button-secondary">View Dimensions &amp; Connections</a>
                 </div>
               </div>
@@ -179,7 +177,7 @@ export default function KoreanStyleInlineFilterPage() {
               <img src={`${imageBase}/inline-filter-media-specifications.png`} alt="QLORA inline filter media and performance specifications reference" className="h-auto w-full rounded-[1.5rem] object-contain" loading="lazy" decoding="async" width="1674" height="935" />
             </div>
             <div className="mt-9 text-center">
-              <a href={inquiryHref} data-quote-request className="button-primary">Discuss Your Filter Configuration</a>
+              <a href={koreanFilterInquiryHref} data-quote-request className="button-primary">Discuss Your Filter Configuration</a>
             </div>
           </div>
         </section>
@@ -226,7 +224,7 @@ export default function KoreanStyleInlineFilterPage() {
               <ul className="mt-6 list-disc space-y-2 pl-5 text-sm leading-6 text-ink/70">
                 {systemFeatures.map((feature) => <li key={feature}>{feature}</li>)}
               </ul>
-              <a href={inquiryHref + '#inquiry-form'} data-quote-request className="button-primary mt-8">Discuss Your Filter Configuration</a>
+              <a href={koreanFilterInquiryHref + '#inquiry-form'} data-quote-request className="button-primary mt-8">Discuss Your Filter Configuration</a>
             </div>
           </div>
         </section>
@@ -255,7 +253,7 @@ export default function KoreanStyleInlineFilterPage() {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Looking for Korean Style Inline Filter Solutions?</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Contact QLORA to discuss your water purifier requirements, filter media combinations and OEM customization options.</p>
             <ContactActions className="mt-9">
-              <a href={inquiryHref} data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
+              <a href={koreanFilterInquiryHref} data-quote-request className="contact-action-primary">Request a Wholesale Quote</a>
             </ContactActions>
           </div>
         </section>

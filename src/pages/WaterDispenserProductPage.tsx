@@ -159,7 +159,7 @@ export default function WaterDispenserProductPage({ slug }: { slug: string }) {
                   ))}
                 </div>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                  <a href="/contact" data-quote-request className="button-primary">Discuss Your Project</a>
+                  <a href="/contact?product=water-dispensers" data-quote-request className="button-primary">Discuss Your Project</a>
                   <a href="/oem-private-label" className="button-secondary">OEM Support</a>
                 </div>
               </div>
@@ -271,7 +271,7 @@ export default function WaterDispenserProductPage({ slug }: { slug: string }) {
             <h2 className="headline mx-auto mt-5 max-w-3xl">Discuss This Water Dispenser Project</h2>
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/65">Tell us your target application, configuration needs and market requirements.</p>
             <ContactActions className="mt-10">
-              <a href="/contact" data-quote-request className="contact-action-primary">Request a Quote</a>
+              <a href="/contact?product=water-dispensers" data-quote-request className="contact-action-primary">Request a Quote</a>
             </ContactActions>
             <div className="mt-4 flex flex-wrap justify-center gap-3">
               <a href="/water-dispensers" className="text-sm font-medium text-white underline underline-offset-4 hover:text-white/80">Back to Water Dispensers</a>

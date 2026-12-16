@@ -109,7 +109,7 @@ export default function CompatibilitySolutionPage({ data }: { data: Compatibilit
               <h1 className="display mt-6 max-w-2xl">{data.title}</h1>
               <p className="body-copy mt-7 max-w-xl">{data.subtitle}</p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-                <a href="/contact" data-quote-request className="button-primary">Request Quote</a>
+                <a href={`/contact?product=${data.path.split("/").pop()}`} data-quote-request className="button-primary">Request Quote</a>
                 <a href="/oem-private-label" className="button-secondary">OEM Service</a>
                 {data.catalogDownload && (
                   <CatalogDownloadLink
@@ -137,7 +137,7 @@ export default function CompatibilitySolutionPage({ data }: { data: Compatibilit
                     <h3 className="text-2xl font-medium tracking-tight">{item.name}</h3>
                     <p className="mt-3 text-sm font-medium text-nordic">{item.models}</p>
                     <p className="mt-4 text-sm leading-6 text-ink/60">{item.description}</p>
-                    <a href="/contact" data-quote-request className="mt-5 inline-flex text-sm font-medium text-nordic">Request Quote →</a>
+                    <a href={`/contact?product=${data.path.split("/").pop()}`} data-quote-request className="mt-5 inline-flex text-sm font-medium text-nordic">Request Quote →</a>
                   </div>
                 </article>
               ))}
@@ -248,7 +248,7 @@ export default function CompatibilitySolutionPage({ data }: { data: Compatibilit
             <h2 className="headline mx-auto mt-5 max-w-3xl">Need Compatibility Verification?</h2>
             <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-white/70">Share your model reference, packaging needs and target market. QLORA will help confirm the right compatible filter solution.</p>
             <ContactActions className="mt-10">
-              <a href="/contact" data-quote-request className="contact-action-primary">Request a Quote</a>
+              <a href={`/contact?product=${data.path.split("/").pop()}`} data-quote-request className="contact-action-primary">Request a Quote</a>
             </ContactActions>
             <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-white/60">
               {data.relatedLinks.map(link => <a key={link.href} href={link.href} className="transition hover:text-white">{link.title}</a>)}
