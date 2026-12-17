@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 const quickConnectGuide = JSON.parse(readFileSync(new URL('../src/data/quickConnectInlineFilterGuide.json', import.meta.url), 'utf8'))
+const hydrogen = JSON.parse(readFileSync(new URL('../src/data/hydrogenGuide.json', import.meta.url), 'utf8'))
 const koreanStyleGuide = JSON.parse(readFileSync(new URL('../src/data/koreanStyleWaterFilterGuide.json', import.meta.url), 'utf8'))
 const siteUrl = 'https://www.qloratech.com'
 const defaultImage = `${siteUrl}/images/hero-kitchen.webp`
@@ -263,6 +264,15 @@ export const indexableRoutes = [
     type: 'article',
     breadcrumbs: [['Technical Knowledge', '/technical-knowledge'], ['Quick-Connect Inline Water Filters Guide', quickConnectGuide.path]],
     schemas: [articleSchema(quickConnectGuide.headline, quickConnectGuide.description, quickConnectGuide.images[0].src, quickConnectGuide.path)],
+  }),
+  route(hydrogen.path, hydrogen.title, hydrogen.description, {
+    image: hydrogen.hero.src,
+    type: 'article',
+    breadcrumbs: [['Technical Knowledge', '/technical-knowledge'], [hydrogen.shortTitle, hydrogen.path]],
+    schemas: [{
+      ...articleSchema(hydrogen.headline, hydrogen.description, hydrogen.hero.src, hydrogen.path),
+      datePublished: hydrogen.date, dateModified: hydrogen.date, inLanguage: 'en',
+    }],
   }),
   route(koreanStyleGuide.path, koreanStyleGuide.title, koreanStyleGuide.description, {
     image: koreanStyleGuide.images.hero.src,

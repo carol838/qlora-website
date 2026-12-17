@@ -4,6 +4,7 @@ import Footer from '../components/Footer'
 import ContactActions from '../components/ContactActions'
 import { absoluteUrl, applySEO } from '../lib/seo'
 import quickConnectGuide from '../data/quickConnectInlineFilterGuide.json'
+import hydrogen from '../data/hydrogenGuide.json'
 import koreanStyleGuide from '../data/koreanStyleWaterFilterGuide.json'
 
 const technicalTopics = [
@@ -26,6 +27,15 @@ const technicalTopics = [
 ]
 
 const featuredGuides = [
+  {
+    slug: 'hydrogen-water-filter-cartridges',
+    category: 'Technical Knowledge',
+    title: hydrogen.headline,
+    excerpt: 'Learn how hydrogen-generating filter media work and how U-type and I-type cartridge designs can be customized for multi-stage water purification systems.',
+    href: hydrogen.path,
+    image: hydrogen.hero.src,
+    imageAlt: hydrogen.hero.alt,
+  },
   {
     slug: 'korean-style-water-filter-guide',
     category: 'Inline Water Filters',
