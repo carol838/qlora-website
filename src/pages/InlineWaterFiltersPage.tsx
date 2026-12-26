@@ -135,6 +135,7 @@ export default function InlineWaterFiltersPage() {
               <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">Korean Style U-Shape Inline Filters</h2>
               <p className="body-copy mt-5">Explore the 296 mm U-shape cartridge format with confirmed 1/4-inch and 3/8-inch connection options for compatible residential water purifier projects.</p>
               <a href="/products/korean-style-inline-filter" className="button-primary mt-8">View U-Shape Inline Filter Cartridges</a>
+              <p className="mt-6">For a matching filter head, explore the <a className="font-medium text-nordic underline" href="/products/twist-lock-water-filters">QL-FX10 twist-lock cartridge</a>.</p>
             </div>
             <div className="lg:col-span-7">
               <div className="overflow-hidden rounded-[1.75rem] border border-line bg-white p-4 shadow-soft">

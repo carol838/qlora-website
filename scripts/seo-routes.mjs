@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 
 const quickConnectGuide = JSON.parse(readFileSync(new URL('../src/data/quickConnectInlineFilterGuide.json', import.meta.url), 'utf8'))
+const fx10 = JSON.parse(readFileSync(new URL('../src/data/fx10.json', import.meta.url), 'utf8'))
 const hydrogen = JSON.parse(readFileSync(new URL('../src/data/hydrogenGuide.json', import.meta.url), 'utf8'))
 const koreanStyleGuide = JSON.parse(readFileSync(new URL('../src/data/koreanStyleWaterFilterGuide.json', import.meta.url), 'utf8'))
 const siteUrl = 'https://www.qloratech.com'
@@ -197,6 +198,10 @@ export const indexableRoutes = [
         itemListElement: ['PP Sediment Inline Filters', 'GAC Inline Filters', 'CTO Inline Filters', 'UF Inline Filters', 'Post Carbon Inline Filters'].map((name, index) => ({ '@type': 'ListItem', position: index + 1, name })),
       },
     }],
+  }),
+  route(fx10.path, fx10.title, fx10.description, {
+    image: fx10.image,
+    breadcrumbs: [['Water Filtration', '/water-filtration'], ['Inline Water Filters', '/products/inline-water-filters'], ['QL-FX10', fx10.path]],
   }),
   route('/products/korean-style-inline-filter', 'Korean-Style Inline Water Filter | QLORA', 'Source 296 mm Korean-style U-shape inline cartridges with 1/4" or 3/8" connections for compatible water purifiers. Wholesale and OEM options from QLORA.', {
     image: '/images/products/korean-style-inline-filter/u-shape-inline-filter-set.png',

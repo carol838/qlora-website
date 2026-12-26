@@ -16,6 +16,7 @@ const reasons = [
 const defaultInquirySubject = 'New QLORA Website Inquiry'
 
 const interests = {
+  'twist-lock-water-filters': 'QL-FX10 Twist-Lock Water Filter Cartridge',
   'ro-systems': 'RO Systems',
   'tankless-ro-system': 'Tankless RO Systems',
   'replacement-filters': 'Replacement Filters',

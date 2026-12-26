@@ -150,6 +150,7 @@ export default function KoreanStyleWaterFilterGuide() {
           <section className="shell py-12 md:py-20">
             <div className="rounded-[2rem] bg-ink px-6 py-14 text-center text-white sm:px-10 md:py-20">
               <h2 className="headline mx-auto max-w-3xl">Explore Korean Style Water Filter Solutions with QLORA</h2>
+              <p className="mt-5">For systems with a twist-lock head, see the <a href="/products/twist-lock-water-filters" className="underline underline-offset-4">QL-FX10 twist-lock filter cartridge</a>.</p>
               <p className="mx-auto mt-6 max-w-2xl leading-7 text-white/70">QLORA provides inline water filtration solutions for water purifier brands, importers, distributors and wholesale buyers. Contact us to discuss your required cartridge dimensions, connection design and filtration configuration.</p>
               <ContactActions>
                 <a href={inlineFilters} className="contact-action-secondary">Explore Inline Water Filters</a>

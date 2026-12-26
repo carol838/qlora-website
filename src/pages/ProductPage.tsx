@@ -9,6 +9,7 @@ import NotFoundPage from './NotFoundPage'
 import InlineShowerFilterPage from './InlineShowerFilterPage'
 import SparklingWaterDispenserPage from './SparklingWaterDispenserPage'
 import InlineWaterFiltersPage from './InlineWaterFiltersPage'
+import FX10 from './FX10'
 import KoreanStyleInlineFilterPage from './KoreanStyleInlineFilterPage'
 import IShapeInlineFilterPage from './IShapeInlineFilterPage'
 
@@ -77,6 +78,7 @@ const products: Record<string, ProductDetail> = {
 
 export default function ProductPage({ slug }: { slug: string }) {
   if (slug === 'i-shape-inline-filter') return <IShapeInlineFilterPage />
+  if (slug === 'twist-lock-water-filters') return <FX10 />
   if (slug === 'korean-style-inline-filter') return <KoreanStyleInlineFilterPage />
   if (slug === 'inline-water-filters') return <InlineWaterFiltersPage />
   if (slug === 'sparkling-water-dispenser') return <SparklingWaterDispenserPage />
