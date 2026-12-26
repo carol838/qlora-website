@@ -37,6 +37,7 @@ const dropdownMenus: DropdownMenu[] = [
       { label: 'Inline Water Filters', subtitle: 'PP / GAC / CTO / UF / Post Carbon', href: '/products/inline-water-filters' },
       { label: 'I-Shape Inline Filters', subtitle: '315 mm / 1/4" & 3/8"', href: '/products/i-shape-inline-filter' },
       { label: 'Korean Style Inline Filters', subtitle: 'U-Shape / 296 mm / 1/4" & 3/8"', href: '/products/korean-style-inline-filter' },
+      { label: 'Twist-Lock Filter Cartridges', subtitle: 'QL-FX10', href: '/products/twist-lock-water-filters' },
       { label: 'Under Sink Filtration', href: '/water-filtration' },
       { label: 'Refrigerator Filters', href: '/products/refrigerator-water-filter' },
       { label: 'Coffee Machine Filters', href: '/products/coffee-machine-filter' },

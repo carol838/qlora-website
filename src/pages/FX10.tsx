@@ -52,7 +52,7 @@ export default function FX10() {
               <a href={quote()} data-quote-request className="button-primary mt-7">Request a Quote</a>
             </div>
           </div>
-          <img src={product.image} fetchPriority="high" alt="QL-FX10 cartridge with the twist-lock connector and sealing rings visible at the top" className="mt-4 h-[max(44svh,56.3vw)] w-full object-cover object-[95%_center] lg:absolute lg:inset-0 lg:mt-0 lg:h-full lg:object-contain lg:object-right" />
+          <img src={product.image} fetchPriority="high" alt="QL-FX10 twist-lock water filter cartridge with and without the filter head." className="mt-4 h-[clamp(56.3vw,48svh,110vw)] w-full object-cover object-[98%_center] lg:absolute lg:inset-0 lg:mt-0 lg:h-full lg:object-contain lg:object-right" />
         </section>
 
         <section className="shell py-16">
@@ -78,10 +78,7 @@ export default function FX10() {
               <p className="body-copy mt-5">For an existing system, share a photo or drawing of the filter head and cartridge connector. We can review the connector profile and seal positions with you before sampling.</p>
               <a href={quote()} data-quote-request className="button-primary mt-7">Request a Quote</a>
             </div>
-            <div className="grid grid-cols-[1fr_2fr] items-center gap-3">
-              <img loading="lazy" className="w-full rounded-2xl" src={assets + 'ql-fx10-cartridge-with-mounting-head.webp'} alt="Single QL-FX10 cartridge fitted to its mounting head" />
-              <img loading="lazy" className="w-full rounded-2xl" src={assets + 'ql-fx10-4-head-mounting-bracket.webp'} alt="Four filter heads mounted side by side on a shared bracket" />
-            </div>
+            <img loading="lazy" className="w-full rounded-2xl" src={assets + 'ql-fx10-4-head-mounting-bracket.webp'} alt="Four filter heads mounted side by side on a shared bracket" />
           </div>
         </section>
 

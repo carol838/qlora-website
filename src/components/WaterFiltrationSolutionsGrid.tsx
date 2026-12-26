@@ -20,6 +20,16 @@ const filtrationCategories = [
     height: 1125,
   },
   {
+    title: 'Twist-Lock Filter Cartridges',
+    description: 'Twist-lock cartridges with matching filter heads for multi-stage water filtration systems.',
+    image: '/images/products/ql-fx10/ql-fx10-hero.webp',
+    alt: 'Bare QL-FX10 cartridge showing the twist-lock connector and sealing rings',
+    href: '/products/twist-lock-water-filters',
+    width: 1672,
+    height: 941,
+    imageFit: 'w-auto aspect-square object-cover object-right rounded-xl',
+  },
+  {
     title: 'Replacement Filter Cartridges',
     description: 'Replacement media options for residential and light commercial filtration systems.',
     image: '/images/water-filtration/pp-filter.webp',
@@ -45,15 +55,6 @@ const filtrationCategories = [
     href: '/products/coffee-machine-filter',
     width: 900,
     height: 600,
-  },
-  {
-    title: 'Shower Filters',
-    description: 'Inline shower filtration with replacement and OEM supply support.',
-    image: '/images/shower-solutions/20-stage-shower-filter-overview.webp',
-    alt: 'Inline shower filter with multi-stage filtration media cross-section',
-    href: '/products/inline-shower-filter',
-    width: 679,
-    height: 679,
   },
 ]
 
@@ -82,7 +83,7 @@ export default function WaterFiltrationSolutionsGrid() {
                 <img
                   src={category.image}
                   alt={category.alt}
-                  className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.025]"
+                  className={`h-full transition duration-500 group-hover:scale-[1.025] ${category.imageFit ?? 'w-full object-contain'}`}
                   loading="lazy"
                   decoding="async"
                   width={category.width}
